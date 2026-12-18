@@ -1,0 +1,100 @@
+{
+ "nhom": [
+  {
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "part": "A",
+   "tu_cau": 1,
+   "den_cau": 18,
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng."
+  },
+  {
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "part": "A",
+   "tu_cau": 19,
+   "den_cau": 30,
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48."
+  },
+  {
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "part": "A",
+   "tu_cau": 31,
+   "den_cau": 48,
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51."
+  },
+  {
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "part": "A",
+   "tu_cau": 49,
+   "den_cau": 68,
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81."
+  },
+  {
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "part": "A",
+   "tu_cau": 69,
+   "den_cau": 90,
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58."
+  },
+  {
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "part": "A",
+   "tu_cau": 91,
+   "den_cau": 100,
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58."
+  },
+  {
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "part": "B",
+   "tu_cau": 101,
+   "den_cau": 120,
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48."
+  },
+  {
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "part": "B",
+   "tu_cau": 121,
+   "den_cau": 140,
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65."
+  },
+  {
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "part": "B",
+   "tu_cau": 141,
+   "den_cau": 160,
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51."
+  },
+  {
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "part": "B",
+   "tu_cau": 161,
+   "den_cau": 180,
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58."
+  },
+  {
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "part": "B",
+   "tu_cau": 181,
+   "den_cau": 200,
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58."
+  }
+ ],
+ "meta": {
+  "ten_bo": "200 câu trắc nghiệm Assembly",
+  "mon": "Assembly Language for x86 Processors (IA-32, MASM, Irvine32)",
+  "nguon": "200_Cau_Trac_Nghiem_Assembly.docx",
+  "tong_cau": 200,
+  "so_nhom": 11,
+  "giao_trinh": "Assembly Language for x86 Processors, 7th edition (Kip R. Irvine, 2014)"
+ }
+}

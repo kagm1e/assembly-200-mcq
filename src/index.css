@@ -1,0 +1,582 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #c9e4f6;
+  --bg-card: #ffffff;
+  --bg-soft: #e4f1fa;
+  --text: #12324f;
+  --text-muted: #4a6880;
+  --border: #a8cde4;
+  --primary: #0f766e;
+  --primary-soft: #d3f2ec;
+  --primary-contrast: #ffffff;
+  --correct: #15803d;
+  --correct-bg: #dcfce7;
+  --wrong: #be123c;
+  --wrong-bg: #ffe4e6;
+  --logo-red-1: #a4162f;
+  --logo-red-2: #6d0c1e;
+  --logo-gold-1: #e0ae2e;
+  --logo-gold-2: #b8860b;
+  --shadow-soft: 0 14px 34px -18px rgba(12, 46, 76, 0.45);
+  --shadow-hover: 0 22px 46px -18px rgba(12, 46, 76, 0.5);
+}
+
+[data-theme="toi"] {
+  --bg: #12161f;
+  --bg-card: #1a2230;
+  --bg-soft: #232c3f;
+  --text: #e5e7eb;
+  --text-muted: #9ca3af;
+  --border: #2c3648;
+  --primary: #2dd4bf;
+  --primary-soft: #134e4a;
+  --primary-contrast: #0b1a18;
+  --correct: #34d399;
+  --correct-bg: #064e3b;
+  --wrong: #fb7185;
+  --wrong-bg: #4c0519;
+  --logo-red-1: #a4162f;
+  --logo-red-2: #5d0a1b;
+  --logo-gold-1: #e0ae2e;
+  --logo-gold-2: #b8860b;
+  --shadow-soft: 0 14px 34px -18px rgba(0, 0, 0, 0.8);
+  --shadow-hover: 0 22px 46px -18px rgba(0, 0, 0, 0.85);
+}
+
+[data-theme="sepia"] {
+  --bg: #f5ebdd;
+  --bg-card: #fbf6ec;
+  --bg-soft: #eee0cc;
+  --text: #4a3b2a;
+  --text-muted: #8a7a63;
+  --border: #e0d0b8;
+  --primary: #0f766e;
+  --primary-soft: #d7e8e4;
+  --primary-contrast: #ffffff;
+  --correct: #2f855a;
+  --correct-bg: #e0f2e9;
+  --wrong: #c53030;
+  --wrong-bg: #fbe4e4;
+  --logo-red-1: #a4162f;
+  --logo-red-2: #6d0c1e;
+  --logo-gold-1: #e0ae2e;
+  --logo-gold-2: #b8860b;
+  --shadow-soft: 0 14px 34px -18px rgba(90, 64, 30, 0.28);
+  --shadow-hover: 0 22px 46px -18px rgba(90, 64, 30, 0.34);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(900px 520px at 6% -10%, rgba(255, 255, 255, 0.55), transparent 62%),
+    radial-gradient(820px 460px at 102% -4%, rgba(255, 255, 255, 0.3), transparent 58%);
+  background-attachment: fixed;
+  color: var(--text);
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+[data-theme="toi"] body {
+  background-image:
+    radial-gradient(900px 520px at 6% -10%, rgba(45, 212, 191, 0.08), transparent 62%),
+    radial-gradient(820px 460px at 102% -4%, rgba(59, 130, 246, 0.08), transparent 58%);
+}
+
+[data-theme="sepia"] body {
+  background-image:
+    radial-gradient(900px 520px at 6% -10%, rgba(255, 255, 255, 0.5), transparent 62%),
+    radial-gradient(820px 460px at 102% -4%, rgba(196, 160, 104, 0.16), transparent 58%);
+}
+
+/* Chuyen mau nhe theo theme (sang / toi / sepia) cho cac block chinh */
+header,
+main,
+footer,
+section,
+article,
+aside,
+nav,
+figure,
+figcaption,
+fieldset {
+  transition: background-color 0.32s ease, border-color 0.32s ease, color 0.32s ease;
+}
+
+/* ---------- Logo chữ M ---------- */
+.brand-logo {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  border-radius: 13px;
+  background: linear-gradient(150deg, var(--logo-red-1), var(--logo-red-2));
+  border: 1px solid rgba(224, 174, 46, 0.5);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.28),
+    0 8px 18px -8px rgba(80, 8, 22, 0.7);
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease;
+}
+
+.brand-logo--lg {
+  width: 64px;
+  height: 64px;
+  border-radius: 19px;
+}
+
+.brand-logo__letter {
+  display: block;
+  font-family: Georgia, "Times New Roman", "Palatino Linotype", serif;
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  transform: translateY(-1px);
+  color: var(--logo-gold-1);
+  background: linear-gradient(180deg, var(--logo-gold-1) 0%, var(--logo-gold-2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.35));
+}
+
+.brand-logo--lg .brand-logo__letter {
+  font-size: 41px;
+  transform: translateY(-2px);
+}
+
+.brand:hover .brand-logo {
+  transform: rotate(-5deg) scale(1.07);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.3),
+    0 12px 22px -8px rgba(80, 8, 22, 0.75);
+}
+
+.brand-logo {
+  animation: logoPop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes logoPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) rotate(-12deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+/* ---------- Thanh tab điều hướng ---------- */
+.nav-tab {
+  position: relative;
+  padding: 0.35rem 0.15rem 0.45rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  transition: color 0.22s ease;
+}
+
+.nav-tab::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--primary), #14b8a6);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+  opacity: 0.85;
+}
+
+.nav-tab:hover {
+  color: var(--text);
+}
+
+.nav-tab:hover::after {
+  transform: scaleX(0.62);
+}
+
+.nav-tab--active {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.nav-tab--active::after {
+  transform: scaleX(1);
+}
+
+/* ---------- Nút đổi giao diện ---------- */
+.theme-btn {
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 0.4rem 0.62rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  background: transparent;
+  transition: transform 0.2s ease, background 0.25s ease, color 0.25s ease,
+    border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.theme-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--primary);
+  color: var(--text);
+}
+
+.theme-btn--active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  box-shadow: 0 6px 14px -8px rgba(15, 118, 110, 0.9);
+}
+
+/* ---------- Chuyển trang ---------- */
+.page-enter {
+  animation: pageEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.994);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ---------- Hiệu ứng xuất hiện lần lượt ---------- */
+.stagger > * {
+  animation: riseIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.stagger > *:nth-child(1) { animation-delay: 0.02s; }
+.stagger > *:nth-child(2) { animation-delay: 0.07s; }
+.stagger > *:nth-child(3) { animation-delay: 0.12s; }
+.stagger > *:nth-child(4) { animation-delay: 0.17s; }
+.stagger > *:nth-child(5) { animation-delay: 0.22s; }
+.stagger > *:nth-child(6) { animation-delay: 0.27s; }
+.stagger > *:nth-child(7) { animation-delay: 0.32s; }
+.stagger > *:nth-child(8) { animation-delay: 0.37s; }
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.pop-in {
+  animation: popIn 0.38s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* ---------- Thẻ nổi ---------- */
+.lift {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease,
+    border-color 0.32s ease, background-color 0.32s ease;
+}
+
+.lift:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(15, 118, 110, 0.45);
+}
+
+/* ---------- Flashcard lật 3D ---------- */
+.flip-scene {
+  perspective: 1600px;
+  cursor: pointer;
+  outline: none;
+}
+
+.flip-inner {
+  position: relative;
+  display: grid;
+  min-height: clamp(300px, 42vh, 400px);
+  transform-style: preserve-3d;
+  transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flip-scene.is-flipped .flip-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.9rem;
+  padding: clamp(1.4rem, 4vw, 2.4rem);
+  border-radius: 1.25rem;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-soft);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: auto;
+  max-height: 68vh;
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+.flip-scene:focus-visible .flip-face {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-soft), var(--shadow-soft);
+}
+
+.flip-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  opacity: 0.9;
+}
+
+.card-swap {
+  animation: cardSwap 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cardSwap {
+  from {
+    opacity: 0;
+    transform: translateX(16px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.flip-scene.is-flipped + .flip-nav-hint {
+  opacity: 1;
+}
+
+/* ---------- Hero ---------- */
+.hero-panel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  background:
+    radial-gradient(420px 220px at 100% 0%, rgba(255, 255, 255, 0.65), transparent 60%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.5));
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(4px);
+}
+
+[data-theme="toi"] .hero-panel {
+  border-color: var(--border);
+  background:
+    radial-gradient(420px 220px at 100% 0%, rgba(45, 212, 191, 0.12), transparent 60%),
+    linear-gradient(135deg, rgba(26, 34, 48, 0.95), rgba(26, 34, 48, 0.8));
+}
+
+[data-theme="sepia"] .hero-panel {
+  border-color: rgba(224, 208, 184, 0.9);
+  background:
+    radial-gradient(420px 220px at 100% 0%, rgba(255, 255, 255, 0.7), transparent 60%),
+    linear-gradient(135deg, rgba(251, 246, 236, 0.95), rgba(245, 235, 221, 0.8));
+}
+
+.hero-panel::after {
+  content: "";
+  position: absolute;
+  right: -70px;
+  bottom: -110px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(15, 118, 110, 0.14), transparent 70%);
+  pointer-events: none;
+}
+
+/* ---------- Chip đếm ---------- */
+.stat-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 118, 110, 0.22);
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: transform 0.25s ease;
+}
+
+.stat-chip:hover {
+  transform: translateY(-1px);
+}
+
+/* ---------- Link hành động nhỏ ---------- */
+.chip-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.28rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, background 0.25s ease, color 0.25s ease,
+    border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.chip-link:hover {
+  transform: translateY(-1px);
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  box-shadow: 0 8px 16px -10px rgba(15, 118, 110, 0.9);
+}
+
+/* ---------- Thanh tiến độ ---------- */
+.progress-track {
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--primary), #14b8a6);
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- Nút chính ---------- */
+.btn-primary {
+  border-radius: 0.85rem;
+  background: var(--primary);
+  color: #fff;
+  padding: 0.55rem 1.05rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.25s ease, filter 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow: 0 12px 22px -12px rgba(15, 118, 110, 0.95);
+}
+
+.btn-primary:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-soft {
+  border-radius: 0.85rem;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text);
+  padding: 0.55rem 1.05rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.btn-soft:hover {
+  transform: translateY(-1px);
+  border-color: var(--primary);
+}
+
+.btn-soft:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ---------- Khối mã Assembly ---------- */
+.code-block {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  border-radius: 0.85rem;
+  border: 1px solid var(--border);
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: Consolas, "Cascadia Mono", "Courier New", monospace;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre;
+  tab-size: 4;
+}
+
+[data-theme="toi"] .code-block {
+  background: #0b1220;
+  border-color: #334155;
+}
+
+[data-theme="sepia"] .code-block {
+  background: #2b2418;
+  border-color: #5b4a30;
+  color: #f2e8d5;
+}
+
+/* ---------- Tôn trọng giảm chuyển động ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .flip-inner {
+    transition: none !important;
+  }
+}

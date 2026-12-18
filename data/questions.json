@@ -1,0 +1,6770 @@
+{
+ "meta": {
+  "ten_bo": "200 câu trắc nghiệm Assembly",
+  "mon": "Assembly Language for x86 Processors (IA-32, MASM, Irvine32)",
+  "nguon": "200_Cau_Trac_Nghiem_Assembly.docx",
+  "tong_cau": 200,
+  "so_nhom": 11,
+  "giao_trinh": "Assembly Language for x86 Processors, 7th edition (Kip R. Irvine, 2014)"
+ },
+ "nhom": [
+  {
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "part": "A",
+   "tu_cau": 1,
+   "den_cau": 18,
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng."
+  },
+  {
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "part": "A",
+   "tu_cau": 19,
+   "den_cau": 30,
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48."
+  },
+  {
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "part": "A",
+   "tu_cau": 31,
+   "den_cau": 48,
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51."
+  },
+  {
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "part": "A",
+   "tu_cau": 49,
+   "den_cau": 68,
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81."
+  },
+  {
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "part": "A",
+   "tu_cau": 69,
+   "den_cau": 90,
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58."
+  },
+  {
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "part": "A",
+   "tu_cau": 91,
+   "den_cau": 100,
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58."
+  },
+  {
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "part": "B",
+   "tu_cau": 101,
+   "den_cau": 120,
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48."
+  },
+  {
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "part": "B",
+   "tu_cau": 121,
+   "den_cau": 140,
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65."
+  },
+  {
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "part": "B",
+   "tu_cau": 141,
+   "den_cau": 160,
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51."
+  },
+  {
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "part": "B",
+   "tu_cau": 161,
+   "den_cau": 180,
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58."
+  },
+  {
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "part": "B",
+   "tu_cau": 181,
+   "den_cau": 200,
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58."
+  }
+ ],
+ "cau_hoi": [
+  {
+   "so_cau": 1,
+   "id": "C001",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Vì sao học Assembly khi đã biết C?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Hiểu trực tiếp cách CPU xử lý lệnh, thanh ghi và bộ nhớ."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Vì mọi chương trình C đều chỉ chạy trên IA-32."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Để thay thế hoàn toàn mọi ngôn ngữ bậc cao."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Vì Assembly không cần trình hợp dịch."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Assembly biểu diễn thao tác gần tập lệnh máy.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 2,
+   "id": "C002",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Những thành phần cơ bản phục vụ xử lý lệnh của CPU gồm gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "CU, ALU và các thanh ghi."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Cache, màn hình và cổng USB."
+    },
+    {
+     "id": "C",
+     "noi_dung": "RAM, ổ SSD và bàn phím."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Linker, assembler và hệ điều hành."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "CU điều khiển; ALU tính toán; thanh ghi lưu trạng thái.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 3,
+   "id": "C003",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Trình tự cơ bản của chu kỳ thực thi lệnh là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Giải mã → thực thi → lấy lệnh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Lấy lệnh → giải mã → thực thi."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Liên kết → hợp dịch → lấy lệnh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Thực thi → lưu ổ cứng → giải mã."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Mô hình fetch–decode–execute.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 4,
+   "id": "C004",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Thanh ghi CPU là gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Một biến luôn nằm trong RAM."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Vùng lưu trữ nhỏ, tốc độ cao bên trong CPU."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Một tập lệnh của trình hợp dịch."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Một ô nhớ trên ổ cứng."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Thanh ghi giữ dữ liệu, địa chỉ hoặc trạng thái.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 5,
+   "id": "C005",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Tại sao không đặt toàn bộ dữ liệu chương trình trong thanh ghi?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Thanh ghi luôn chậm hơn RAM."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Số lượng thanh ghi kiến trúc và dung lượng của chúng hữu hạn."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Thanh ghi chỉ chứa địa chỉ, không chứa dữ liệu."
+    },
+    {
+     "id": "D",
+     "noi_dung": "CPU không thể ghi vào thanh ghi."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Dữ liệu không vừa phải lưu ở vùng nhớ khác.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 6,
+   "id": "C006",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Nhận định nào đúng về thanh ghi, cache và RAM?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "RAM thường nhanh hơn thanh ghi."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Thanh ghi có dung lượng lớn hơn RAM."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Thanh ghi thường rất nhanh và nhỏ; cache giảm độ trễ; RAM có dung lượng lớn hơn."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Cache là tên gọi khác của EFLAGS."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Ba cấp có kích thước và vai trò khác nhau.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 7,
+   "id": "C007",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Bộ thanh ghi đa dụng 32 bit của IA-32 gồm?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EAX, EBX, ECX, EDX, EIP, EFLAGS, CS, DS."
+    },
+    {
+     "id": "B",
+     "noi_dung": "RAX, RBX, RCX, RDX, R8, R9, R10, R11."
+    },
+    {
+     "id": "C",
+     "noi_dung": "EAX, EBX, ECX, EDX, ESI, EDI, EBP, ESP."
+    },
+    {
+     "id": "D",
+     "noi_dung": "AX, BX, CX, DX, AH, AL, BH, BL."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "EIP và EFLAGS không thuộc nhóm 8 thanh ghi đa dụng.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 8,
+   "id": "C008",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Nhận định nào đúng về công dụng của EAX, EBX, ECX, EDX?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ECX chỉ chứa cờ, EDX chỉ chứa địa chỉ lệnh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EBX không được phép dùng làm biến tạm."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ECX thường là bộ đếm; EAX, EBX, EDX có thể lưu dữ liệu và xử lý nhiều nhiệm vụ."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EAX chỉ làm phép cộng, EBX chỉ làm phép trừ."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Một số lệnh có thanh ghi ngầm định, nhưng công dụng không hoàn toàn cố định.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 9,
+   "id": "C009",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "AH tương ứng với các bit nào của EAX?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Bit 31–24."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Bit 23–16."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Bit 15–8."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Bit 7–0."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: AX là 16 bit thấp; AH và AL mỗi thanh ghi 8 bit.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 10,
+   "id": "C010",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "EAX thay đổi thế nào khi chỉ ghi vào AL?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Cả 32 bit đều bị xóa."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ 8 bit cao nhất thay đổi."
+    },
+    {
+     "id": "C",
+     "noi_dung": "16 bit cao bị xóa."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Chỉ 8 bit thấp bị thay đổi."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: AL là một phần của EAX.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 11,
+   "id": "C011",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "EIP chứa thông tin gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Địa chỉ lệnh tiếp theo theo luồng thực thi."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Đỉnh stack."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Cờ trạng thái."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Giá trị tổng của chương trình."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lệnh CALL, RET, JMP có thể điều khiển EIP.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 12,
+   "id": "C012",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Nhận định đúng nhất về NOP là gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "CPU bỏ qua NOP mà EIP không thay đổi."
+    },
+    {
+     "id": "B",
+     "noi_dung": "NOP đặt EAX bằng 0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "NOP xóa toàn bộ stack."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Không thay đổi dữ liệu/cờ theo ngữ nghĩa lệnh; luồng lệnh vẫn tiến đến lệnh kế tiếp."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: NOP vẫn là lệnh máy; thường hữu ích để căn chỉnh hoặc chèn khoảng trống.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 13,
+   "id": "C013",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Thanh ghi chứa địa chỉ đỉnh stack hiện tại là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ESP."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EBP."
+    },
+    {
+     "id": "C",
+     "noi_dung": "EFLAGS."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EIP."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "ESP là stack pointer.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 14,
+   "id": "C014",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Vai trò thường gặp của EBP là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Mốc truy cập tham số và biến cục bộ trong khung stack."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Thanh ghi chứa cờ zero."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Thanh ghi chứa địa chỉ lệnh kế tiếp."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Bộ đếm số lần LOOP."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "EBP thường ổn định trong stack frame truyền thống.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 15,
+   "id": "C015",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Trong lệnh chuỗi, ESI và EDI thường giữ gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Bộ đếm và cờ dấu tương ứng."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Địa chỉ trở về và kích thước stack tương ứng."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Địa chỉ nguồn và đích tương ứng."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Thương và số dư tương ứng."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "ESI chỉ nguồn, EDI chỉ đích trong MOVS.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 16,
+   "id": "C016",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Tại sao CPU cần EFLAGS?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Lưu trạng thái phép toán và các cờ điều khiển để phục vụ các lệnh tiếp theo."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Thay thế toàn bộ thanh ghi đa dụng."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Lưu địa chỉ từng phần tử mảng."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Lưu tên chương trình con."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Jcc thường kiểm tra các cờ trạng thái.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 17,
+   "id": "C017",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "Ghép cờ và ý nghĩa nào đúng?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "CF và OF luôn có cùng giá trị."
+    },
+    {
+     "id": "B",
+     "noi_dung": "CF: nhớ/mượn; ZF: kết quả 0; SF: bit dấu; OF: tràn có dấu."
+    },
+    {
+     "id": "C",
+     "noi_dung": "CF: kết quả 0; ZF: tràn có dấu; SF: nhớ; OF: bit dấu."
+    },
+    {
+     "id": "D",
+     "noi_dung": "ZF phản ánh kích thước toán hạng."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "CF và OF xét hai cách diễn giải số khác nhau.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 18,
+   "id": "C018",
+   "phan": "A",
+   "so_nhom": 1,
+   "ten_nhom": "Kiến trúc máy tính và thanh ghi",
+   "cau_hoi": "CPU IA-32 chỉ xử lý được dữ liệu 32 bit?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Có, nhưng chỉ khi dùng Irvine32."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Có, BYTE và WORD không tồn tại."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Không, có thể xử lý cả toán hạng 8, 16 và 32 bit."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Không, chỉ xử lý được 64 bit."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Độ rộng kiến trúc không đồng nghĩa mọi toán hạng cùng độ rộng.",
+   "nguon": "chapt_02.pdf, slide 4–20, 26–27; NOP là kiến thức mở rộng.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 19,
+   "id": "C019",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "Các thành phần cú pháp thông thường của một dòng lệnh gồm?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Chỉ nhãn và chú thích."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Bắt buộc có hai toán hạng."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Nhãn (nếu có), mnemonic, toán hạng (nếu có), chú thích (nếu có)."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Chỉ tên thư viện và mã máy."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "NOP không cần toán hạng, INC có một toán hạng.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 20,
+   "id": "C020",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "Trong mẫu INCLUDE Irvine32.inc; .data; .code; main PROC; main ENDP; END main, nhận định nào đúng?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": ".data chứa lệnh, .code chứa biến; END main là lệnh CPU nhảy về đầu."
+    },
+    {
+     "id": "B",
+     "noi_dung": ".data khai báo dữ liệu, .code chứa lệnh, PROC/ENDP bao định nghĩa thủ tục; END main kết thúc nguồn và chỉ điểm vào."
+    },
+    {
+     "id": "C",
+     "noi_dung": "main ENDP tự in kết quả và tự thoát chương trình."
+    },
+    {
+     "id": "D",
+     "noi_dung": "INCLUDE là lệnh chạy khi CPU đang thực thi; PROC là biến."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "INCLUDE và các chỉ thị cấu trúc được trình hợp dịch xử lý.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 21,
+   "id": "C021",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "Ý nghĩa đúng của .386, .model flat,stdcall và .stack 4096 là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Khai báo ba thanh ghi CPU."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chọn tập lệnh phù hợp, mô hình bộ nhớ phẳng và quy ước gọi, khai báo stack 4096 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Ép CPU vật lý chạy ở 386 MHz, tạo RAM 4096 MB."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Đặt EAX bằng 386, ESP bằng 4096."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Các chỉ thị dành cho MASM, không phải lệnh MOV.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 22,
+   "id": "C022",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "Quy trình xây dựng chương trình Assembly thông thường?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": ".asm → hợp dịch → .obj → liên kết → .exe → nạp và chạy."
+    },
+    {
+     "id": "B",
+     "noi_dung": ".obj → CPU tự sinh .asm → chạy."
+    },
+    {
+     "id": "C",
+     "noi_dung": ".asm → linker → .exe → assembler."
+    },
+    {
+     "id": "D",
+     "noi_dung": ".exe → hợp dịch → .asm → .obj."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Assembler và linker có vai trò khác nhau.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 23,
+   "id": "C023",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "Phát biểu đúng về instruction và directive?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Directive và instruction đều là lệnh máy thực thi trực tiếp."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Instruction được mã hóa để CPU thực thi; directive hướng dẫn trình hợp dịch."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Directive chỉ xuất hiện khi CPU chạy."
+    },
+    {
+     "id": "D",
+     "noi_dung": "MOV là directive; .data là instruction."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Ví dụ instruction ADD; directive DWORD.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 24,
+   "id": "C024",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "BYTE, WORD, DWORD, QWORD lần lượt chiếm bao nhiêu byte?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1, 2, 8, 16."
+    },
+    {
+     "id": "B",
+     "noi_dung": "8, 16, 32, 64."
+    },
+    {
+     "id": "C",
+     "noi_dung": "1, 4, 8, 16."
+    },
+    {
+     "id": "D",
+     "noi_dung": "1, 2, 4, 8."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "1 byte = 8 bit; các giá trị 8, 16, 32, 64 ở đơn vị bit.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 25,
+   "id": "C025",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "DWORD và SDWORD khác nhau thế nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "DWORD chỉ lưu địa chỉ."
+    },
+    {
+     "id": "B",
+     "noi_dung": "DWORD là 32 bit, SDWORD là 16 bit."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Cùng 32 bit, khai báo không dấu và có dấu tương ứng."
+    },
+    {
+     "id": "D",
+     "noi_dung": "SDWORD lưu thêm một byte dấu."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Cách diễn giải số còn tùy lệnh có dấu/không dấu.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 26,
+   "id": "C026",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "a DWORD ? có nghĩa gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Cấp chỗ 4 byte, không chỉ định giá trị khởi tạo trong mã nguồn."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Khai báo 4 biến độc lập."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Khai báo một byte ký tự '?' ."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Khai báo a bằng số 0 một cách tường minh."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Không nên dựa vào giá trị chưa được khởi tạo.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 27,
+   "id": "C027",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "a DWORD 10 DUP(0) cấp bao nhiêu byte?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "20 byte."
+    },
+    {
+     "id": "B",
+     "noi_dung": "40 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "10 byte."
+    },
+    {
+     "id": "D",
+     "noi_dung": "4 byte."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "10 phần tử, mỗi phần tử 4 byte.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 28,
+   "id": "C028",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "Khác biệt giữa mov eax,a và mov eax,OFFSET a (a là DWORD)?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Cả hai lấy địa chỉ của a."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Lệnh đầu lấy giá trị; lệnh sau lấy địa chỉ của a."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Cả hai cộng địa chỉ với giá trị a."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Lệnh đầu lấy địa chỉ; lệnh sau lấy giá trị."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: OFFSET không đọc dữ liệu nằm tại địa chỉ biến.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 29,
+   "id": "C029",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "DWORD 12345678h được lưu theo Little Endian với thứ tự byte địa chỉ tăng dần nào?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "56h, 78h, 12h, 34h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "78h, 56h, 34h, 12h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "12h, 34h, 56h, 78h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "34h, 12h, 78h, 56h."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Byte thấp nhất đặt tại địa chỉ thấp nhất.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 30,
+   "id": "C030",
+   "phan": "A",
+   "so_nhom": 2,
+   "ten_nhom": "Cấu trúc chương trình và dữ liệu",
+   "cau_hoi": "Cặp thủ tục Irvine32 và công dụng nào đúng?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ReadInt: nhập số có dấu; WriteDec: in số không dấu."
+    },
+    {
+     "id": "B",
+     "noi_dung": "WriteString: in số nguyên có dấu."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ReadInt: in số; WriteDec: nhập chuỗi."
+    },
+    {
+     "id": "D",
+     "noi_dung": "DumpRegs: sắp xếp mảng; Crlf: đọc số."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Thư viện cung cấp các thủ tục hỗ trợ, không phải tập lệnh CPU.",
+   "nguon": "chapt_03.pdf, slide 3–48; chapt_04.pdf, slide 41–51; chapt_05.pdf, slide 32–48.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 31,
+   "id": "C031",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "MOV đích,nguồn có tác dụng gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Sao chép nguồn vào đích, không làm mất nguồn."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Xóa đích và nguồn."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Cộng nguồn vào đích."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Hoán đổi đích với nguồn."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "MOV không phải XCHG.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 32,
+   "id": "C032",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "MOV có ảnh hưởng đến cờ CF, ZF, SF, OF không?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Chỉ cập nhật CF và OF."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Luôn đặt tất cả cờ bằng 0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Chỉ cập nhật ZF."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Không thay đổi các cờ này."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: MOV chỉ truyền dữ liệu.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 33,
+   "id": "C033",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Nếu a,b là hai DWORD trong bộ nhớ, vì sao mov a,b không hợp lệ?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "DWORD không được phép dùng MOV."
+    },
+    {
+     "id": "B",
+     "noi_dung": "MOV chỉ nhận hằng số."
+    },
+    {
+     "id": "C",
+     "noi_dung": "MOV thông thường không cho cả hai toán hạng đều là bộ nhớ."
+    },
+    {
+     "id": "D",
+     "noi_dung": "a và b bắt buộc có cùng địa chỉ."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Dùng mov eax,b rồi mov a,eax.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 34,
+   "id": "C034",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Làm sao đưa AL vào EAX và mở rộng bằng 0 một cách hợp lệ?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "mov al,eax."
+    },
+    {
+     "id": "B",
+     "noi_dung": "mov eax,al."
+    },
+    {
+     "id": "C",
+     "noi_dung": "movsx eax,al trong mọi trường hợp."
+    },
+    {
+     "id": "D",
+     "noi_dung": "movzx eax,al."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: MOVZX cho phép đích rộng hơn nguồn.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 35,
+   "id": "C035",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Nếu AL=FFh, cặp kết quả MOVZX và MOVSX vào EAX là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "000000FFh và 000000FFh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "000000FFh và FFFFFFFFh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "FFFFFFFFh và 000000FFh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "FFFFFFFFh và FFFFFFFFh."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: MOVSX sao chép bit dấu, MOVZX điền 0.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 36,
+   "id": "C036",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Phát biểu đúng về INC/DEC so với ADD/SUB?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "INC/DEC luôn đặt CF=0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "INC/DEC tăng/giảm 1 và không thay đổi CF."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ADD/SUB không thay đổi bất cứ cờ nào."
+    },
+    {
+     "id": "D",
+     "noi_dung": "INC và ADD chỉ dùng cho số không dấu."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: INC/DEC cập nhật các cờ khác nhưng giữ CF.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 37,
+   "id": "C037",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Vì sao xor eax,eax cho EAX=0?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "XOR luôn xóa cả hai toán hạng."
+    },
+    {
+     "id": "B",
+     "noi_dung": "XOR lấy số đối của EAX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Mọi bit XOR với chính nó đều bằng 0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "XOR chỉ giữ bit thấp nhất."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Đây là thao tác xóa thanh ghi thường gặp.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 38,
+   "id": "C038",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Khác biệt giữa xor eax,eax và mov eax,0?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "XOR cập nhật cờ trạng thái; MOV không."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Cả hai luôn giữ nguyên flags."
+    },
+    {
+     "id": "C",
+     "noi_dung": "XOR đặt EAX thành 1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "MOV cập nhật cờ; XOR không."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: XOR đặt ZF=1 và CF=OF=0.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 39,
+   "id": "C039",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Trong phép tính 8 bit 7Fh + 1, CF và OF bằng bao nhiêu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "CF=1, OF=0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "CF=0, OF=1."
+    },
+    {
+     "id": "C",
+     "noi_dung": "CF=0, OF=0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "CF=1, OF=1."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: 127+1 vượt miền có dấu nhưng không vượt miền không dấu.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 40,
+   "id": "C040",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Số đối của một số nguyên x được biểu diễn theo mã bù hai bằng cách nào trong cùng độ rộng?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Đưa mọi bit về 0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ đổi bit thấp nhất."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Đảo bit x rồi cộng 1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Đảo bit x rồi trừ 1."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Phép lấy bù hai tạo số đối theo modulo 2^n.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 41,
+   "id": "C041",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "NEG eax tương đương phép tính nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EAX = EAX - 1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EAX = EAX + 1."
+    },
+    {
+     "id": "C",
+     "noi_dung": "EAX = NOT EAX."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EAX = 0 - EAX."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "NEG lấy số đối, không phải chỉ đảo bit.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 42,
+   "id": "C042",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "and eax,1 làm gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Đặt tất cả bit bằng 1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Giữ bit dấu, xóa các bit còn lại."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Giữ bit thấp nhất, xóa các bit còn lại."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Đảo bit thấp nhất."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "AND với mặt nạ 1 lọc LSB.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 43,
+   "id": "C043",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Nhận định nào đúng về OR, XOR và NOT?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "OR xóa bit được chọn, XOR không thay đổi bit nào, NOT cộng 1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "OR và XOR đều thực hiện phép trừ; NOT cập nhật ZF theo hiệu."
+    },
+    {
+     "id": "C",
+     "noi_dung": "OR đặt bit được chọn thành 1, XOR đảo bit được chọn, NOT đảo toàn bộ bit."
+    },
+    {
+     "id": "D",
+     "noi_dung": "OR lấy số đối, XOR đặt tất cả bit bằng 1, NOT chỉ đảo bit dấu."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "OR với bit 1 đặt bit, XOR với bit 1 đảo bit, NOT đảo từng bit.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 44,
+   "id": "C044",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Nhận định đúng về SHL, SHR và SAR là gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "SHL dịch trái, SHR dịch phải chèn 0, SAR dịch phải giữ bit dấu."
+    },
+    {
+     "id": "B",
+     "noi_dung": "SHL dịch phải, SHR dịch trái, SAR đảo các bit."
+    },
+    {
+     "id": "C",
+     "noi_dung": "SHR giữ bit dấu, SAR luôn chèn 0, SHL xoay vòng bit."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Cả ba đều là phép xoay vòng bit."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "SHL/SHR dịch logic; SAR dịch số học và lặp bit dấu.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 45,
+   "id": "C045",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Khi nào SHL eax,1 tương đương nhân 2 theo giá trị số?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Luôn đúng theo số nguyên không giới hạn."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ khi EAX bằng 0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Chỉ khi EAX âm."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Khi kết quả không vượt miền biểu diễn phù hợp."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Các bit bị đẩy ra ngoài độ rộng bị mất.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 46,
+   "id": "C046",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Phân biệt MUL và IMUL; với mul ebx, tích đầy đủ lưu ở đâu?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "MUL không dấu, IMUL có dấu; tích MUL 64 bit vào EDX:EAX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Cả hai có dấu; tích MUL 64 bit chỉ vào EBX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Cả hai không dấu; tích vào ECX:EBX."
+    },
+    {
+     "id": "D",
+     "noi_dung": "MUL có dấu, IMUL không dấu; tích vào EDX:EAX."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "MUL và IMUL khác cách diễn giải toán hạng; EDX là phần cao của tích MUL, EAX là phần thấp.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 47,
+   "id": "C047",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Với div ebx (số chia 32 bit), thương và số dư lần lượt ở đâu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EAX và EDX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EBX và ECX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ECX và EDX."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EDX và EAX."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: Số bị chia là EDX:EAX.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 48,
+   "id": "C048",
+   "phan": "A",
+   "so_nhom": 3,
+   "ten_nhom": "Lệnh cơ bản, số học và cờ",
+   "cau_hoi": "Chia một số 32 bit trong EAX: thường dùng lệnh nào trước DIV (không dấu) và IDIV (có dấu) tương ứng?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "MOV EDX,EAX và MOV EDX,EAX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "XOR EDX,EDX và CDQ."
+    },
+    {
+     "id": "C",
+     "noi_dung": "CDQ và XOR EDX,EDX."
+    },
+    {
+     "id": "D",
+     "noi_dung": "INC EDX và DEC EDX."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: DIV số 32 bit cần phần cao bằng 0; CDQ mở rộng bit dấu EAX sang EDX trước IDIV.",
+   "nguon": "chapt_04.pdf, slide 3–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–51.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 49,
+   "id": "C049",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "CMP eax,ebx có tác dụng gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Thay đổi EIP ngay lập tức."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Lưu hiệu vào EBX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Lưu hiệu vào EAX."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Cập nhật các cờ theo EAX - EBX nhưng không lưu hiệu."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "CMP chuẩn bị cờ cho Jcc.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 50,
+   "id": "C050",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Điểm khác nhau chính giữa CMP và SUB?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "CMP cập nhật cờ, SUB không."
+    },
+    {
+     "id": "B",
+     "noi_dung": "CMP lưu hiệu vào đích, SUB không."
+    },
+    {
+     "id": "C",
+     "noi_dung": "SUB chỉ nhận hằng số."
+    },
+    {
+     "id": "D",
+     "noi_dung": "SUB lưu hiệu vào đích, CMP không."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Cả hai cập nhật cờ từ phép trừ.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 51,
+   "id": "C051",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "TEST khác AND ở điểm nào?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "TEST thực hiện phép trừ."
+    },
+    {
+     "id": "B",
+     "noi_dung": "TEST giữ cờ nhưng ghi đè đích."
+    },
+    {
+     "id": "C",
+     "noi_dung": "TEST cập nhật cờ nhưng không lưu kết quả AND."
+    },
+    {
+     "id": "D",
+     "noi_dung": "AND không thay đổi cờ."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: TEST thích hợp kiểm tra bit không làm mất toán hạng.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 52,
+   "id": "C052",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Để nhảy tới sochan nếu EAX chẵn, chọn đoạn nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "test eax,2; jz sochan."
+    },
+    {
+     "id": "B",
+     "noi_dung": "cmp eax,1; je sochan."
+    },
+    {
+     "id": "C",
+     "noi_dung": "test eax,1; jz sochan."
+    },
+    {
+     "id": "D",
+     "noi_dung": "test eax,1; jnz sochan."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Bit thấp nhất bằng 0 đối với số chẵn.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 53,
+   "id": "C053",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "JMP khác Jcc như thế nào?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "JMP đẩy địa chỉ trở về lên stack."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Jcc luôn nhảy, JMP không bao giờ nhảy."
+    },
+    {
+     "id": "C",
+     "noi_dung": "JMP không điều kiện, Jcc chỉ nhảy khi điều kiện cờ thỏa mãn."
+    },
+    {
+     "id": "D",
+     "noi_dung": "JMP cập nhật ZF từ địa chỉ nhảy."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "CALL mới lưu địa chỉ trở về.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 54,
+   "id": "C054",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "JE và JZ kiểm tra điều kiện nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ZF=1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "CF=1."
+    },
+    {
+     "id": "C",
+     "noi_dung": "SF=0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "OF=1."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Hai mnemonic có cùng điều kiện nhảy.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 55,
+   "id": "C055",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Sau CMP hai số có dấu, lệnh nhảy nào tương ứng 'lớn hơn'?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "JBE."
+    },
+    {
+     "id": "B",
+     "noi_dung": "JA."
+    },
+    {
+     "id": "C",
+     "noi_dung": "JG."
+    },
+    {
+     "id": "D",
+     "noi_dung": "JL."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: JA dành cho so sánh không dấu lớn hơn.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 56,
+   "id": "C056",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "EAX=-1, EBX=1. Sau cmp eax,ebx, phát biểu nào đúng?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "JA thỏa mãn, JG không thỏa mãn."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Cả JA và JG thỏa mãn."
+    },
+    {
+     "id": "C",
+     "noi_dung": "JG thỏa mãn, JA không thỏa mãn."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Cả hai không thỏa mãn."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: FFFFFFFFh là số rất lớn nếu xem không dấu.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 57,
+   "id": "C057",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Đoạn lệnh sau có vấn đề gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": [
+    "cmp eax,ebx",
+    "inc ecx",
+    "je bangnhau"
+   ],
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "JE luôn dùng cờ của CMP ban đầu."
+    },
+    {
+     "id": "B",
+     "noi_dung": "INC có thể ghi đè ZF cần cho JE."
+    },
+    {
+     "id": "C",
+     "noi_dung": "CMP làm tăng ECX."
+    },
+    {
+     "id": "D",
+     "noi_dung": "INC không thay đổi cờ nào."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Cần tránh thay đổi cờ giữa CMP và Jcc.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 58,
+   "id": "C058",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Để thực hiện if–else trong Assembly nên sử dụng cơ chế nào?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "CALL bắt buộc cho mọi nhánh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ LOOP, không dùng nhảy điều kiện."
+    },
+    {
+     "id": "C",
+     "noi_dung": "CMP/Jcc để chọn nhánh, JMP để bỏ qua nhánh còn lại khi cần."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Chỉ MOV toàn bộ các nhánh vào EAX."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Rẽ nhánh do EIP thay đổi theo kết quả điều kiện.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 59,
+   "id": "C059",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Sau khi thực hiện nhánh else, vì sao thường cần JMP tới nhãn kết thúc?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Tránh chạy tiếp vào thân nhánh if và ghi đè kết quả."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Để tăng số lần lặp."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Để CMP tự động cập nhật lại cờ."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Để lưu EAX lên stack."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: Không có JMP, luồng tuần tự tiếp tục sang code sau.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 60,
+   "id": "C060",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Với số có dấu a trong EAX, đoạn nào loại đúng những giá trị không thỏa 0 < a < 10?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "cmp eax,0; jne fail; cmp eax,10; jne fail."
+    },
+    {
+     "id": "B",
+     "noi_dung": "cmp eax,0; jge fail; cmp eax,10; jle fail."
+    },
+    {
+     "id": "C",
+     "noi_dung": "cmp eax,10; je fail."
+    },
+    {
+     "id": "D",
+     "noi_dung": "cmp eax,0; jle fail; cmp eax,10; jge fail."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "AND cần cả hai điều kiện đúng, nên sai một điều kiện là đủ loại.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 61,
+   "id": "C061",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Điều kiện a=1 hoặc a=2 được kiểm tra như thế nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "cmp eax,1; je fail; cmp eax,2; je fail."
+    },
+    {
+     "id": "B",
+     "noi_dung": "cmp eax,3; je ok."
+    },
+    {
+     "id": "C",
+     "noi_dung": "cmp eax,1; jne fail; cmp eax,2; jne fail."
+    },
+    {
+     "id": "D",
+     "noi_dung": "cmp eax,1; je ok; cmp eax,2; je ok; jmp fail."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "OR đúng khi ít nhất một điều kiện đúng.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 62,
+   "id": "C062",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Cấu trúc switch–case có thể cài đặt bằng gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Chỉ MOV không rẽ nhánh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ PUSH và POP."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Một lệnh DIV duy nhất."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Chuỗi CMP/JE hoặc bảng nhảy."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Mỗi trường hợp chuyển tới mã tương ứng.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 63,
+   "id": "C063",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Bản chất LOOP trong IA-32 mặc định là gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Nhảy khi ZF=1, không giảm ECX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Tăng ECX rồi nhảy."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Giảm EAX, nhảy khi EAX âm."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Giảm ECX rồi nhảy nếu ECX khác 0; không cập nhật cờ."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "LOOP tự kiểm tra bộ đếm.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 64,
+   "id": "C064",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "ECX=0 và thực hiện LOOP, ECX mới là gì?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "80000000h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "FFFFFFFFh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "0."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Bộ đếm bị giảm theo modulo 2^32, có thể lặp rất lâu.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 65,
+   "id": "C065",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "While và do-while khác nhau ở đâu?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "While kiểm tra sau, do-while kiểm tra trước."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Cả hai luôn thực hiện thân ít nhất một lần."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Do-while không có điều kiện dừng."
+    },
+    {
+     "id": "D",
+     "noi_dung": "While kiểm tra trước, do-while kiểm tra sau."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Do-while thực hiện thân ít nhất một lần.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 66,
+   "id": "C066",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Hai vòng LOOP lồng nhau dùng ECX. Cách nào bảo toàn vòng ngoài?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Gán ECX=0 sau vòng trong."
+    },
+    {
+     "id": "B",
+     "noi_dung": "PUSH EAX trước rồi POP EDX sau."
+    },
+    {
+     "id": "C",
+     "noi_dung": "PUSH ECX trước khi gán bộ đếm vòng trong; POP ECX sau vòng trong."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Không cần lưu vì LOOP tự giữ giá trị vòng ngoài."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Hai vòng dùng cùng thanh ghi; cần lưu bộ đếm ngoài.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 67,
+   "id": "C067",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "LOOP và DEC ECX; JNZ giống và khác nhau ở đâu?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "LOOP cập nhật CF, DEC không giảm ECX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Hoàn toàn tương đương cả về cờ."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Mục đích lặp giống nhau trong ngữ cảnh phù hợp; DEC cập nhật cờ, LOOP không."
+    },
+    {
+     "id": "D",
+     "noi_dung": "DEC ECX luôn tạo ZF=0."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Cẩn thận khi chương trình cần giữ cờ.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 68,
+   "id": "C068",
+   "phan": "A",
+   "so_nhom": 4,
+   "ten_nhom": "Rẽ nhánh và vòng lặp",
+   "cau_hoi": "Đoạn sau cho kết quả EAX bằng bao nhiêu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": [
+    "mov ecx,10",
+    "xor eax,eax",
+    "L1: test ecx,1",
+    "jnz skip",
+    "add eax,ecx",
+    "skip: loop L1"
+   ],
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "25."
+    },
+    {
+     "id": "B",
+     "noi_dung": "55."
+    },
+    {
+     "id": "C",
+     "noi_dung": "30."
+    },
+    {
+     "id": "D",
+     "noi_dung": "10."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Chỉ cộng 10+8+6+4+2; TEST/JNZ là phán đoán trong vòng lặp.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–34, 39–61, 73–81.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 69,
+   "id": "C069",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Vì sao xảy ra cạnh tranh thanh ghi?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Nhiều nhiệm vụ cần dùng cùng số lượng thanh ghi hữu hạn."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Mỗi thanh ghi chỉ được phép dùng một lần."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Mỗi phép tính cấp phát vô hạn thanh ghi mới."
+    },
+    {
+     "id": "D",
+     "noi_dung": "CPU tự nhân bản thanh ghi theo số vòng lặp."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Cần bảo toàn hoặc lưu tạm giá trị còn dùng.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 70,
+   "id": "C070",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Stack hoạt động theo nguyên tắc nào?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Chọn giá trị lớn nhất trước."
+    },
+    {
+     "id": "B",
+     "noi_dung": "LIFO: vào sau ra trước."
+    },
+    {
+     "id": "C",
+     "noi_dung": "FIFO: vào trước ra trước."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Truy cập theo thứ tự bảng chữ cái."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Stack dùng đỉnh duy nhất cho PUSH/POP.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 71,
+   "id": "C071",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Với push eax (32 bit), CPU làm gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Tăng ESP 4 rồi ghi EAX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Ghi EAX rồi tăng ESP 4."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Giảm ESP 4 rồi ghi EAX vào đỉnh mới."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Giảm EAX 4 và giữ ESP."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Stack x86 phát triển xuống địa chỉ thấp.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 72,
+   "id": "C072",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Với pop eax (32 bit), CPU làm gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Đọc DWORD tại ESP vào EAX rồi tăng ESP 4."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Tăng EAX 4 rồi lưu EAX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Giảm ESP 4 rồi mới đọc."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Xóa EAX rồi giữ nguyên ESP."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "POP lấy giá trị ở đỉnh stack.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 73,
+   "id": "C073",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Muốn phục hồi đúng sau push eax; push ebx; push ecx, thứ tự POP nào đúng?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "pop ebx; pop ecx; pop eax."
+    },
+    {
+     "id": "B",
+     "noi_dung": "pop ecx; pop ebx; pop eax."
+    },
+    {
+     "id": "C",
+     "noi_dung": "pop ecx; pop eax; pop ebx."
+    },
+    {
+     "id": "D",
+     "noi_dung": "pop eax; pop ebx; pop ecx."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Cần đảo thứ tự theo LIFO.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 74,
+   "id": "C074",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Kết quả của push eax; push ebx; pop eax; pop ebx là gì?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Giữ nguyên cả hai."
+    },
+    {
+     "id": "B",
+     "noi_dung": "ESP tăng 8 byte sau toàn bộ đoạn."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Hoán đổi EAX và EBX."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Cả hai bằng EAX ban đầu."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Đỉnh chứa EBX cũ nên POP EAX lấy EBX cũ.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 75,
+   "id": "C075",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Lệnh nào lưu EFLAGS 32 bit lên stack?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "PUSH EAX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "MOV EIP,EFLAGS."
+    },
+    {
+     "id": "C",
+     "noi_dung": "PUSH ESP."
+    },
+    {
+     "id": "D",
+     "noi_dung": "PUSHFD."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: PUSH thanh ghi đa dụng chỉ lưu thanh ghi đó.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 76,
+   "id": "C076",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Stack x86 thông thường phát triển theo hướng nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Từ địa chỉ cao tới địa chỉ thấp."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Từ thấp tới cao."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Luôn cố định ở một địa chỉ."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Phụ thuộc giá trị ZF."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "PUSH 32 bit làm ESP giảm 4.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 77,
+   "id": "C077",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Nếu thủ tục PUSH một DWORD nhưng đến RET chưa lấy nó ra hoặc điều chỉnh ESP, nguy cơ là gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "RET lấy nhầm dữ liệu làm địa chỉ trở về."
+    },
+    {
+     "id": "B",
+     "noi_dung": "RET tự tìm và bỏ qua dữ liệu thừa."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Stack vẫn đúng vì mỗi CALL xóa toàn stack."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EIP được lưu tự động trong EAX."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: Phải cân bằng ngăn xếp trước RET.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 78,
+   "id": "C078",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Khác biệt chính giữa stack và thanh ghi là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Stack là một thanh ghi 32 bit duy nhất."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Stack không lưu được dữ liệu tạm."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Thanh ghi luôn nằm trên stack."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Stack là vùng bộ nhớ quản lý qua ESP; thanh ghi nằm trong CPU."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Stack lưu nhiều dữ liệu và địa chỉ trở về.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 79,
+   "id": "C079",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "CALL khác JMP ở điểm cốt lõi nào?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Cả hai luôn lưu EFLAGS."
+    },
+    {
+     "id": "B",
+     "noi_dung": "JMP lưu địa chỉ trở về; CALL không."
+    },
+    {
+     "id": "C",
+     "noi_dung": "CALL lưu địa chỉ lệnh trở về trên stack; JMP không."
+    },
+    {
+     "id": "D",
+     "noi_dung": "CALL chỉ tăng ECX."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "CALL hỗ trợ trở về bằng RET.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 80,
+   "id": "C080",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "RET biết địa chỉ trở về bằng cách nào?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Tìm nhãn main từ mã nguồn."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Đọc địa chỉ từ EAX trong mọi trường hợp."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Tự tăng EIP tới thủ tục kế tiếp."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Lấy địa chỉ trên đỉnh stack để chuyển điều khiển."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "CALL trước đó đã ghi địa chỉ trở về.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 81,
+   "id": "C081",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "A gọi B và B gọi C. Khi C RET rồi B RET, luồng về đâu?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "C → A → C."
+    },
+    {
+     "id": "B",
+     "noi_dung": "C → A → B."
+    },
+    {
+     "id": "C",
+     "noi_dung": "C → B → A."
+    },
+    {
+     "id": "D",
+     "noi_dung": "B → C → A."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Các địa chỉ trở về được POP theo LIFO.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 82,
+   "id": "C082",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Trong quy ước gọi 32 bit phổ biến, kết quả số nguyên 32 bit thường trả qua?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ZF."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EIP."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ESP."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EAX."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "EAX thường là thanh ghi trả kết quả, tùy quy ước.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 83,
+   "id": "C083",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Thủ tục trả tổng qua EAX có vấn đề gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": [
+    "tong PROC",
+    " push eax",
+    " add eax,ebx",
+    " pop eax",
+    " ret",
+    "tong ENDP"
+   ],
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "RET luôn xóa EBX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "POP EAX khôi phục giá trị cũ, làm mất tổng."
+    },
+    {
+     "id": "C",
+     "noi_dung": "PUSH EAX làm EAX=0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "ADD không tính được tổng."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Không bảo toàn thanh ghi chứa giá trị trả về theo cách này.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 84,
+   "id": "C084",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "PROC USES ebx ecx trong MASM có vai trò gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Tự cộng EBX và ECX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Sinh thao tác bảo toàn và khôi phục EBX, ECX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Khai báo EBX, ECX là biến toàn cục trong RAM."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Đặt EBX, ECX bằng 0."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "USES hỗ trợ lưu thanh ghi thủ tục.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 85,
+   "id": "C085",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Thủ tục có phải bảo toàn tất cả thanh ghi không?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Không; phải tuân theo quy ước gọi và giao diện, giữ những thanh ghi cần bảo toàn."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ cần bảo toàn EIP bằng MOV."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Không cần bảo toàn thanh ghi nào trong mọi trường hợp."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Có, cả EAX chứa kết quả luôn phải khôi phục."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: Caller/callee có trách nhiệm khác nhau.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 86,
+   "id": "C086",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Có thể truyền tham số thủ tục bằng những cách nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Qua thanh ghi, stack hoặc vùng nhớ/địa chỉ theo quy ước."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ qua ZF."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Chỉ qua EIP."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Chỉ bằng tên biến không cần dữ liệu."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Truyền giá trị và truyền địa chỉ là hai ngữ nghĩa khác nhau.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 87,
+   "id": "C087",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "push ebp; mov ebp,esp thường nhằm mục đích gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Lưu địa chỉ lệnh tiếp theo vào EAX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Thiết lập mốc khung stack truyền thống, giữ EBP cũ."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Xóa toàn bộ stack."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Nhảy qua chương trình con."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "EBP giúp truy cập tham số và biến cục bộ qua offset ổn định.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 88,
+   "id": "C088",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "RET 8 trong near procedure IA-32 làm gì?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Trả về giá trị EAX=8."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Lấy địa chỉ trở về rồi tăng ESP thêm 8 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Nhảy qua 8 lệnh ở chương trình gọi."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Thực hiện RET tám lần."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Thường dùng dọn hai tham số DWORD theo quy ước phù hợp.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 89,
+   "id": "C089",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "Tại sao đệ quy sâu có thể làm chương trình lỗi?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "RET không thực hiện được trong đệ quy."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Mỗi lời gọi cần địa chỉ trở về và có thể cần khung stack; có thể tràn stack."
+    },
+    {
+     "id": "C",
+     "noi_dung": "EAX chỉ chứa được một số nguyên."
+    },
+    {
+     "id": "D",
+     "noi_dung": "CPU không hỗ trợ CALL lồng nhau."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Phải có điều kiện dừng và đủ miền stack.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 90,
+   "id": "C090",
+   "phan": "A",
+   "so_nhom": 5,
+   "ten_nhom": "Stack và chương trình con",
+   "cau_hoi": "ECX đếm vòng LOOP ngoài, thủ tục xuly làm đổi ECX. Cách nào giữ vòng lặp?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "call xuly; pop ecx; loop lap mà không push."
+    },
+    {
+     "id": "B",
+     "noi_dung": "push ecx; call xuly; pop ecx; loop lap."
+    },
+    {
+     "id": "C",
+     "noi_dung": "call xuly; push ecx; loop lap."
+    },
+    {
+     "id": "D",
+     "noi_dung": "mov ecx,0; call xuly; loop lap."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Lưu trước khi bị ghi đè và khôi phục sau lời gọi.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 91,
+   "id": "C091",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "Mảng a DWORD 3,5,7,9 được bố trí thế nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Mỗi phần tử chiếm 8 byte."
+    },
+    {
+     "id": "B",
+     "noi_dung": "4 phần tử liên tiếp, mỗi phần tử 4 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "4 thanh ghi luôn riêng biệt."
+    },
+    {
+     "id": "D",
+     "noi_dung": "4 phần tử cách nhau 1 byte."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "DWORD có kích thước 4 byte.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 92,
+   "id": "C092",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "Với a DWORD 3,5,7,9, TYPE, LENGTHOF, SIZEOF lần lượt là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "4, 4, 16."
+    },
+    {
+     "id": "B",
+     "noi_dung": "1, 4, 4."
+    },
+    {
+     "id": "C",
+     "noi_dung": "16, 4, 4."
+    },
+    {
+     "id": "D",
+     "noi_dung": "4, 16, 4."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: TYPE là byte/phần tử; LENGTHOF là số phần tử; SIZEOF là số byte.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 93,
+   "id": "C093",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "Sau mov esi,OFFSET a; mov eax,[esi], EAX chứa gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Địa chỉ đầu a."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Kích thước toàn mảng."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Chỉ số phần tử cuối."
+    },
+    {
+     "id": "D",
+     "noi_dung": "DWORD đầu tiên của a."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Dấu ngoặc vuông truy cập nội dung bộ nhớ.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 94,
+   "id": "C094",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "Duyệt từng phần tử DWORD bằng con trỏ ESI, tăng ESI bao nhiêu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1 byte."
+    },
+    {
+     "id": "B",
+     "noi_dung": "32 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "2 byte."
+    },
+    {
+     "id": "D",
+     "noi_dung": "4 byte."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Mỗi DWORD dài 4 byte, không phải 32 byte.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 95,
+   "id": "C095",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "Tìm max trong mảng không rỗng có thể toàn số âm, nên khởi tạo?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "max = 1 luôn đúng."
+    },
+    {
+     "id": "B",
+     "noi_dung": "max = giá trị bất kỳ không cần kiểm tra."
+    },
+    {
+     "id": "C",
+     "noi_dung": "max = 0 luôn đúng."
+    },
+    {
+     "id": "D",
+     "noi_dung": "max = phần tử đầu."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Khởi tạo từ dữ liệu tránh lỗi với mảng toàn âm.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 96,
+   "id": "C096",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "Để tính tổng a DWORD 3,5,7,9, chọn vai trò thanh ghi và kết quả đúng?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EAX đếm, ESI lưu tổng, ECX địa chỉ; tổng 16."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EAX lưu tổng, EIP địa chỉ, ESP đếm; tổng 21."
+    },
+    {
+     "id": "C",
+     "noi_dung": "EAX lưu tổng, ESI địa chỉ, ECX đếm; tổng 9."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EAX lưu tổng, ESI địa chỉ, ECX đếm; tổng 24."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "3+5+7+9=24; ESI tăng 4 mỗi lượt, ECX đếm số phần tử.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 97,
+   "id": "C097",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "Khi truy cập ngoài mảng, Assembly thông thường làm gì?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Luôn trả về 0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Không tự kiểm tra giới hạn theo khai báo mảng; có thể đọc dữ liệu khác hoặc lỗi truy cập."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Luôn báo lỗi ngay khi hợp dịch."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Tự mở rộng mảng."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Cần kiểm tra chỉ số và địa chỉ hợp lệ.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 98,
+   "id": "C098",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "Mảng hai chiều lưu theo hàng, N cột, S byte/phần tử. Offset của a[i][j] (chỉ số từ 0) là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "(i*N+j)*S."
+    },
+    {
+     "id": "B",
+     "noi_dung": "(i+j)*N."
+    },
+    {
+     "id": "C",
+     "noi_dung": "i+j*S."
+    },
+    {
+     "id": "D",
+     "noi_dung": "(j*N+i)*S."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Đếm i hàng đủ N phần tử rồi tới cột j.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 99,
+   "id": "C099",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "Vì sao khai báo s BYTE \"Hello\",0?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Byte 0 lưu số lượng ký tự 5."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Khai báo chuỗi bắt buộc kết thúc bằng ký tự '0'."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Byte 0 là ký tự phải in thêm ở cuối."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Byte 0 đánh dấu kết thúc chuỗi cho các thủ tục như WriteString."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: NUL là giá trị 0, khác ASCII '0'=30h.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 100,
+   "id": "C100",
+   "phan": "A",
+   "so_nhom": 6,
+   "ten_nhom": "Mảng và chuỗi",
+   "cau_hoi": "REP MOVSB mặc định trong IA-32 sử dụng thành phần nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ESI nguồn, EDI đích, ECX số lần, DF hướng di chuyển."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EBP nguồn, EFLAGS đích."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ESP nguồn, EIP đích, ECX kích thước stack."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EAX nguồn, EBX đích, ZF số lần."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Mỗi MOVSB sao chép một byte theo hướng DF.",
+   "nguon": "chapt_04.pdf, slide 49–62, 71–74; chapt_09.pdf, slide 3–19, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 101,
+   "id": "C101",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Ban đầu EAX=12345678h. Sau mov al,0AAh, EAX bằng bao nhiêu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1234AA78h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "123456AAh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "AA345678h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "000000AAh."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: AL là 8 bit thấp, chỉ thay 78h bằng AAh.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 102,
+   "id": "C102",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Ban đầu EAX=12345678h. Sau mov ah,0ABh, EAX bằng bao nhiêu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "123456ABh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "1234AB78h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "AB345678h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "0000AB78h."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: AH là các bit 15–8.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 103,
+   "id": "C103",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Ban đầu EAX=87654321h. Sau mov ax,1234h, EAX bằng bao nhiêu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "87651234h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "00001234h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "87654334h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "12344321h."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: AX thay 16 bit thấp, giữ 16 bit cao.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 104,
+   "id": "C104",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Nếu EAX=89ABCDEFh thì AX, AH, AL lần lượt bằng bao nhiêu?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "CDEFh, CDh, EFh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "CDEFh, EFh, CDh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ABCDh, ABh, CDh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "89ABh, 89h, ABh."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lấy 4 chữ số hex cuối là AX, tách 2 cặp byte.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 105,
+   "id": "C105",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Số nguyên có dấu 8 bit có miền biểu diễn nào?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "−127 đến 128."
+    },
+    {
+     "id": "B",
+     "noi_dung": "−128 đến 127."
+    },
+    {
+     "id": "C",
+     "noi_dung": "−255 đến 255."
+    },
+    {
+     "id": "D",
+     "noi_dung": "0 đến 255."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Bù hai có miền −2^7 đến 2^7−1.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 106,
+   "id": "C106",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Giá trị FFh nếu diễn giải theo số nguyên 8 bit không dấu và có dấu lần lượt là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "127 và −1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "255 và −255."
+    },
+    {
+     "id": "C",
+     "noi_dung": "255 và −1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "−1 và 255."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Cùng bit nhưng cách diễn giải khác nhau.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 107,
+   "id": "C107",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Biểu diễn 8 bit của số −5 theo mã bù hai là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "10000101b."
+    },
+    {
+     "id": "B",
+     "noi_dung": "11111011b."
+    },
+    {
+     "id": "C",
+     "noi_dung": "11111010b."
+    },
+    {
+     "id": "D",
+     "noi_dung": "00000101b."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "5=00000101b, đảo bit và cộng 1.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 108,
+   "id": "C108",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Một DWORD có giá trị 01020304h ở địa chỉ 1000h. Byte tại 1002h là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "01h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "04h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "03h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "02h."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Thứ tự địa chỉ tăng dần: 04,03,02,01.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 109,
+   "id": "C109",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Nếu a BYTE 10,20 và b WORD 100, SIZEOF a và SIZEOF b lần lượt là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1 và 2."
+    },
+    {
+     "id": "B",
+     "noi_dung": "2 và 2."
+    },
+    {
+     "id": "C",
+     "noi_dung": "2 và 1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "16 và 16."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Hai BYTE chiếm 2 byte; một WORD cũng chiếm 2 byte.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 110,
+   "id": "C110",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Khai báo a WORD 3 DUP(2 DUP(7)) tạo bao nhiêu phần tử và byte?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "2 phần tử, 4 byte."
+    },
+    {
+     "id": "B",
+     "noi_dung": "3 phần tử, 6 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "6 phần tử, 24 byte."
+    },
+    {
+     "id": "D",
+     "noi_dung": "6 phần tử, 12 byte."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: DUP lồng nhau tạo 3×2 phần tử WORD.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 111,
+   "id": "C111",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Khai báo s BYTE \"ABC\",0. LENGTHOF s và độ dài nội dung chuỗi lần lượt là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "4 và 4."
+    },
+    {
+     "id": "B",
+     "noi_dung": "3 và 3."
+    },
+    {
+     "id": "C",
+     "noi_dung": "3 và 4."
+    },
+    {
+     "id": "D",
+     "noi_dung": "4 và 3."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: LENGTHOF tính cả byte NUL; độ dài chuỗi không tính NUL.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 112,
+   "id": "C112",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Với a DWORD 100,200,300, lệnh mov eax,a[4] đọc giá trị nào?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "300."
+    },
+    {
+     "id": "B",
+     "noi_dung": "200."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Địa chỉ của a cộng 4."
+    },
+    {
+     "id": "D",
+     "noi_dung": "100."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: MASM dùng độ dời byte, a[4] là phần tử DWORD thứ hai.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 113,
+   "id": "C113",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Giả sử EBX=1000h, ESI=3, địa chỉ hiệu dụng [ebx+esi*4+8] là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1020h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "100Eh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "1010h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "1014h."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: 3×4+8 = 20 decimal = 14h; cộng 1000h.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 114,
+   "id": "C114",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Lệnh nào lấy địa chỉ hiệu dụng [ebx+esi*4] vào EAX mà không đọc dữ liệu tại đó?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "lea eax,[ebx+esi*4]."
+    },
+    {
+     "id": "B",
+     "noi_dung": "push [ebx+esi*4]."
+    },
+    {
+     "id": "C",
+     "noi_dung": "add eax,[ebx+esi*4]."
+    },
+    {
+     "id": "D",
+     "noi_dung": "mov eax,[ebx+esi*4]."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: LEA tính địa chỉ, MOV đọc nội dung.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 115,
+   "id": "C115",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Độ rộng của a WORD 0 tại bộ nhớ là 16 bit. Lệnh nào tải và mở rộng không dấu vào EAX?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "mov ax,a rồi luôn coi EAX đúng mà không xử lý bit cao."
+    },
+    {
+     "id": "B",
+     "noi_dung": "movzx ax,a."
+    },
+    {
+     "id": "C",
+     "noi_dung": "mov eax,a."
+    },
+    {
+     "id": "D",
+     "noi_dung": "movzx eax,a."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Đích MOVZX phải rộng hơn nguồn.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 116,
+   "id": "C116",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Nếu AL=80h, sau movsx eax,al, EAX là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "80000000h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "00000080h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "FFFFFF80h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "00000000h."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Bit dấu bằng 1 nên các bit mở rộng đều là 1.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 117,
+   "id": "C117",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Lệnh mov ax,12345678h có vấn đề gì với toán hạng đích?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Lệnh tự ghi phần cao vào EDX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "AX không chứa đủ hằng 32 bit; kích thước không phù hợp."
+    },
+    {
+     "id": "C",
+     "noi_dung": "AX là thanh ghi 32 bit nên hợp lệ nguyên vẹn."
+    },
+    {
+     "id": "D",
+     "noi_dung": "AX chỉ lưu ký tự ASCII."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: AX chỉ có 16 bit; không thể giữ toàn bộ hằng.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 118,
+   "id": "C118",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Khai báo N EQU 10 trong MASM và N DWORD 10 khác nhau thế nào?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EQU định nghĩa hằng ký hiệu, DWORD dành vùng nhớ 4 byte."
+    },
+    {
+     "id": "B",
+     "noi_dung": "DWORD là chỉ thị tạo hằng không chiếm bộ nhớ."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Cả hai luôn tạo 4 byte dữ liệu."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EQU tạo biến thay đổi lúc chạy."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: EQU không cấp ô nhớ như khai báo biến.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 119,
+   "id": "C119",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Nếu muốn xem thanh ghi và cờ khi debug bằng Irvine32, thủ tục phù hợp nhất là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "WriteChar."
+    },
+    {
+     "id": "B",
+     "noi_dung": "DumpRegs."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ReadString."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Crlf."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "DumpRegs giúp quan sát trạng thái CPU.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 120,
+   "id": "C120",
+   "phan": "B",
+   "so_nhom": 7,
+   "ten_nhom": "Thanh ghi, biểu diễn dữ liệu và địa chỉ",
+   "cau_hoi": "Sau mov eax,5, cần in số thập phân không dấu 5 bằng Irvine32. Gọi thủ tục nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "call ReadDec."
+    },
+    {
+     "id": "B",
+     "noi_dung": "call WriteDec."
+    },
+    {
+     "id": "C",
+     "noi_dung": "call DumpMem."
+    },
+    {
+     "id": "D",
+     "noi_dung": "call WriteString."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "WriteDec in số không dấu trong EAX; WriteString nhận địa chỉ chuỗi.",
+   "nguon": "chapt_01.pdf, slide 18–38; chapt_02.pdf, slide 13–20; chapt_03.pdf, slide 26–48; chapt_04.pdf, slide 3–16, 40–62; chapt_05.pdf, slide 36–48.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 121,
+   "id": "C121",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=FFh; add al,1. AL, CF, OF, ZF lần lượt là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "00h,1,0,1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "FFh,1,1,0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "00h,0,1,1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "01h,0,0,0."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: 255+1 tràn không dấu, còn −1+1=0 trong miền có dấu.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 122,
+   "id": "C122",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=80h; sub al,1. AL, CF, OF lần lượt là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "7Fh,1,0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "7Fh,0,1."
+    },
+    {
+     "id": "C",
+     "noi_dung": "81h,0,0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "FFh,1,1."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: −128−1 vượt miền có dấu, còn 128−1 không mượn.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 123,
+   "id": "C123",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=00h; sub al,1. AL, CF, SF lần lượt là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "FFh,0,0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "01h,1,0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "FFh,1,1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "00h,1,1."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: 0−1 cần mượn; kết quả 8 bit là FFh.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 124,
+   "id": "C124",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=7Fh; inc al. Nếu CF ban đầu=1, CF sau lệnh bằng bao nhiêu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Bằng OF nhưng không thể biết."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Không xác định."
+    },
+    {
+     "id": "D",
+     "noi_dung": "0."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: INC giữ nguyên CF; OF trong ví dụ là 1.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 125,
+   "id": "C125",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=80h; neg al. Kết quả AL và OF là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "7Fh,0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "00h,0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "80h,1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "80h,0."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: −128 không có số đối biểu diễn được trong 8 bit có dấu.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 126,
+   "id": "C126",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=55h; not al. Kết quả là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "00h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "AAh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "56h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "A9h."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Đảo tất cả bit: 01010101 thành 10101010.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 127,
+   "id": "C127",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=0Fh; or al,80h. Kết quả là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "8Fh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "0Fh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "80h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "7Fh."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "OR đặt bit 7 thành 1 và giữ các bit thấp khác.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 128,
+   "id": "C128",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=F3h; and al,0Fh. Kết quả là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "F0h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "03h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "FFh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "0Fh."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "AND 0Fh chỉ giữ bốn bit thấp.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 129,
+   "id": "C129",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=AAh; xor al,0FFh. Kết quả là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "FFh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "00h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "AAh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "55h."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "XOR với toàn bit 1 đảo toàn bộ byte.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 130,
+   "id": "C130",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=81h; shl al,1. AL và CF là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "01h,1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "C0h,1."
+    },
+    {
+     "id": "C",
+     "noi_dung": "02h,0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "02h,1."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Bit cao nhất tràn ra CF, bit thấp được điền 0.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 131,
+   "id": "C131",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=81h; shr al,1. AL và CF là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "40h,1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "81h,0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "40h,0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "C0h,1."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: SHR chèn 0 vào bit cao; bit thấp 1 đi vào CF.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 132,
+   "id": "C132",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=81h; sar al,1. AL và CF là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "40h,1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "C0h,0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "02h,1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "C0h,1."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: SAR giữ bit dấu 1 khi dịch phải.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 133,
+   "id": "C133",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "AL=81h; rol al,1. AL bằng bao nhiêu?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "03h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "40h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "C0h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "02h."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: ROL vòng bit cao nhất về bit thấp.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 134,
+   "id": "C134",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "EAX=5 và EBX=6. Sau mul ebx, EDX:EAX là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "00000000h:0000000Bh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "00000001h:0000001Eh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "00000000h:0000001Eh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "0000001Eh:00000000h."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "5×6=30=1Eh; phần cao bằng 0.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 135,
+   "id": "C135",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "EAX=FFFFFFFFh, EBX=2. Sau mul ebx, EDX:EAX là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "FFFFFFFFh:FFFFFFFEh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "00000002h:FFFFFFFFh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "00000000h:FFFFFFFEh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "00000001h:FFFFFFFEh."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: 4294967295×2=1FFFFFFFEh, cần 33 bit.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 136,
+   "id": "C136",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "EAX=−12; EBX=5; CDQ; IDIV EBX. Thương EAX và dư EDX là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "2 và −2."
+    },
+    {
+     "id": "B",
+     "noi_dung": "−2 và 2."
+    },
+    {
+     "id": "C",
+     "noi_dung": "−3 và 3."
+    },
+    {
+     "id": "D",
+     "noi_dung": "−2 và −2."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: IDIV làm tròn thương về 0, dư cùng dấu số bị chia.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 137,
+   "id": "C137",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "EDX=0, EAX=17, EBX=4. Sau DIV EBX, muốn in số dư qua WriteDec nên làm gì?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "mov edx,eax rồi call WriteDec."
+    },
+    {
+     "id": "B",
+     "noi_dung": "mov ebx,edx rồi call WriteDec."
+    },
+    {
+     "id": "C",
+     "noi_dung": "call WriteDec ngay để in số dư."
+    },
+    {
+     "id": "D",
+     "noi_dung": "mov eax,edx rồi call WriteDec."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Thương 4 ở EAX; dư 1 ở EDX; WriteDec nhận EAX.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 138,
+   "id": "C138",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "Với DIV EBX, trường hợp nào gây ngoại lệ chia (#DE)?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Chỉ khi phần dư khác 0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ khi EDX=0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "EBX=0 hoặc thương không chứa vừa EAX."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Mọi trường hợp EAX lẻ."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Chia 0 hoặc thương vượt miền biểu diễn là lỗi.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 139,
+   "id": "C139",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "EAX=FFFFFFFFh; add eax,1; adc edx,0. Nếu EDX ban đầu=5, EDX cuối bằng?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "6."
+    },
+    {
+     "id": "B",
+     "noi_dung": "5."
+    },
+    {
+     "id": "C",
+     "noi_dung": "FFFFFFFFh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "0."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: ADD tạo CF=1, ADC cộng cả CF vào EDX.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 140,
+   "id": "C140",
+   "phan": "B",
+   "so_nhom": 8,
+   "ten_nhom": "Tính toán, thao tác bit và cờ",
+   "cau_hoi": "EDX=3, EAX=0. Sau sub eax,1; sbb edx,0, cặp EDX:EAX là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "4:FFFFFFFFh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "2:00000000h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "2:FFFFFFFFh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "3:FFFFFFFFh."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: SBB trừ thêm CF=1 từ phép trừ phần thấp.",
+   "nguon": "chapt_04.pdf, slide 18–38; chapt_06.pdf, slide 3–19; chapt_07.pdf, slide 3–65.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 141,
+   "id": "C141",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "EAX=5, EBX=5. Sau CMP EAX,EBX, cờ ZF và EAX là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ZF=1, EAX=0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "ZF=0, EAX=0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ZF=1, EAX=5."
+    },
+    {
+     "id": "D",
+     "noi_dung": "ZF=0, EAX=5."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Hiệu bằng 0 chỉ dùng cập nhật cờ; CMP không ghi EAX.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 142,
+   "id": "C142",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "EAX=6. Sau TEST EAX,1, ZF và EAX là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ZF=1, EAX=0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "ZF=0, EAX=6."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ZF=1, EAX=6."
+    },
+    {
+     "id": "D",
+     "noi_dung": "ZF=0, EAX=1."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: 6 AND 1=0, nhưng TEST không ghi toán hạng.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 143,
+   "id": "C143",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "EAX=3, EBX=7. Sau cmp eax,ebx; jl nho, có nhảy không (số có dấu)?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Không, vì ZF=0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Không, vì EAX không đổi."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Chỉ nhảy khi ECX=0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Có."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "3 nhỏ hơn 7 nên JL thỏa.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 144,
+   "id": "C144",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Nếu muốn nhảy khi hai số không bằng nhau sau CMP, lệnh phù hợp?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "JAE."
+    },
+    {
+     "id": "B",
+     "noi_dung": "JZ."
+    },
+    {
+     "id": "C",
+     "noi_dung": "JNE."
+    },
+    {
+     "id": "D",
+     "noi_dung": "JE."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "JNE/JNZ kiểm tra ZF=0.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 145,
+   "id": "C145",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "EAX=0, EBX=0. Sau cmp eax,ebx; mov ecx,7; je equal, liệu JE nhảy không?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Không, JE kiểm tra ECX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Không thể biết do ECX đổi."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Có, MOV không thay đổi ZF."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Không, MOV đặt ZF=0."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: MOV bảo toàn cờ sinh bởi CMP.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 146,
+   "id": "C146",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "EAX=5, EBX=5. Sau cmp eax,ebx; xor edx,edx; jne L1, JNE có nhảy không?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Không thể biết vì XOR không tác động cờ."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Có, JNE kiểm tra EAX khác 0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Có, XOR luôn tạo ZF=0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Không, XOR tạo ZF=1."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Cờ bị thay đổi bởi XOR; kết quả nhảy tình cờ vẫn như so sánh.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 147,
+   "id": "C147",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "EAX=2, EBX=3. Sau cmp eax,ebx; xor edx,edx; je L1, chuyện gì xảy ra?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EAX bị đổi thành EBX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "JE nhảy sai so với kiểm tra bằng nhau ban đầu."
+    },
+    {
+     "id": "C",
+     "noi_dung": "XOR làm EIP nhảy trước JE."
+    },
+    {
+     "id": "D",
+     "noi_dung": "JE không nhảy vì CMP là lệnh duy nhất đổi ZF."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: XOR tạo ZF=1 dù 2 khác 3.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 148,
+   "id": "C148",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Để kiểm tra EAX khác 0 mà không thay đổi EAX, dùng lệnh nào trước JNZ?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "mov eax,0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "test eax,eax."
+    },
+    {
+     "id": "C",
+     "noi_dung": "and eax,0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "xor eax,eax."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "TEST tự AND giá trị với chính nó, cập nhật ZF.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 149,
+   "id": "C149",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Đoạn lệnh sau thực hiện bao nhiêu lần ADD?",
+   "nhan": [],
+   "code": [
+    "mov ecx,4",
+    "L1: add eax,1",
+    "loop L1"
+   ],
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "4 lần."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Vô hạn."
+    },
+    {
+     "id": "C",
+     "noi_dung": "5 lần."
+    },
+    {
+     "id": "D",
+     "noi_dung": "3 lần."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "ECX lần lượt giảm 4→3→2→1→0.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 150,
+   "id": "C150",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Kết quả EAX sau đoạn sau là gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": [
+    "xor eax,eax",
+    "mov ecx,4",
+    "L1: add eax,ecx",
+    "loop L1"
+   ],
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "4."
+    },
+    {
+     "id": "B",
+     "noi_dung": "10."
+    },
+    {
+     "id": "C",
+     "noi_dung": "16."
+    },
+    {
+     "id": "D",
+     "noi_dung": "6."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Tổng 4+3+2+1=10.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 151,
+   "id": "C151",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Cho n có thể bằng 0 trong ECX. Kiểm tra nào giúp tránh vào thân vòng đếm không cần lặp?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "inc ecx trước thân."
+    },
+    {
+     "id": "B",
+     "noi_dung": "mov ecx,1 trước thân bất kể n."
+    },
+    {
+     "id": "C",
+     "noi_dung": "test ecx,ecx; jz done trước thân."
+    },
+    {
+     "id": "D",
+     "noi_dung": "loop done trước thân rồi luôn chạy thân."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Cần nhảy qua vòng khi số lần bằng 0.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 152,
+   "id": "C152",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Vòng ngoài 3 lượt, trong mỗi lượt lưu ECX, chạy vòng trong 4 lượt, phục hồi ECX. Thân vòng trong chạy bao nhiêu lần?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "3."
+    },
+    {
+     "id": "B",
+     "noi_dung": "7."
+    },
+    {
+     "id": "C",
+     "noi_dung": "12."
+    },
+    {
+     "id": "D",
+     "noi_dung": "4."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "3×4=12.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 153,
+   "id": "C153",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Dùng LOOP lồng nhau nhưng không lưu ECX, sau vòng trong ECX=0. LOOP ngoài tiếp theo làm gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Không giảm và kết thúc ngay."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Đặt ECX=1."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Khôi phục ECX ngoài tự động."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Giảm ECX thành FFFFFFFFh và có thể lặp sai rất nhiều."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Lỗi chia sẻ bộ đếm rất thường gặp.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 154,
+   "id": "C154",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Lệnh LOOPE/LOOPZ tiếp tục lặp khi nào (IA-32 mặc định)?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Chỉ ZF=1, không giảm ECX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Sau khi giảm ECX, ECX khác 0 và ZF=1."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ECX khác 0 và ZF=0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "ECX=0 và ZF=1."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: LOOPE kiểm tra đồng thời bộ đếm và ZF.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 155,
+   "id": "C155",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Lệnh LOOPNE/LOOPNZ tiếp tục lặp khi nào?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ECX=0 và ZF=0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ SF=1."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Sau khi giảm ECX, ECX khác 0 và ZF=0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "ECX khác 0 và ZF=1."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: LOOPNE dừng nếu ECX=0 hoặc ZF=1.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 156,
+   "id": "C156",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Kiểm tra số có dấu EAX âm sau TEST EAX,EAX nên dùng?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "JA."
+    },
+    {
+     "id": "B",
+     "noi_dung": "JZ."
+    },
+    {
+     "id": "C",
+     "noi_dung": "JS."
+    },
+    {
+     "id": "D",
+     "noi_dung": "JBE."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "TEST cập nhật SF theo bit dấu.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 157,
+   "id": "C157",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Trong vòng lặp tính tổng chẵn, nhãn skip đặt ngay trước LOOP nhằm mục đích gì?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Bỏ qua phép cộng đối với số không thỏa nhưng vẫn giảm bộ đếm."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Khởi tạo lại ECX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Bỏ qua cả LOOP làm vòng lặp luôn dừng."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Chuyển số lẻ thành chẵn."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Nhánh bỏ qua vẫn thực hiện logic điều khiển vòng.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 158,
+   "id": "C158",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Cho EAX=5, EBX=2. Kết quả đoạn sau?",
+   "nhan": [],
+   "code": [
+    "cmp eax,ebx",
+    "jle done",
+    "sub eax,ebx",
+    "done:"
+   ],
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EAX=5."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EAX=7."
+    },
+    {
+     "id": "C",
+     "noi_dung": "EAX=2."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EAX=3."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "5>2 nên JLE không nhảy, thực hiện phép trừ.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 159,
+   "id": "C159",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Để mô phỏng for (i=0; i<5; i++) với ECX đếm số lượt còn lại, ECX phải khởi tạo?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "5."
+    },
+    {
+     "id": "B",
+     "noi_dung": "4."
+    },
+    {
+     "id": "C",
+     "noi_dung": "0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "6."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Có 5 lượt, i nhận 0,1,2,3,4.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 160,
+   "id": "C160",
+   "phan": "B",
+   "so_nhom": 9,
+   "ten_nhom": "Phán đoán, điều kiện và vòng lặp",
+   "cau_hoi": "Để kiểm tra a trong EAX có chia hết cho 3 (a là số không dấu 32 bit), kiểm tra gì sau DIV với EDX đã được xóa và EBX=3?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EDX bằng 0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EBX bằng 0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "EAX bằng 0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "CF bằng 1."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: EDX chứa số dư; không nên dùng cờ không xác định sau DIV.",
+   "nguon": "chapt_04.pdf, slide 64–74; chapt_06.pdf, slide 16–61; chapt_07.pdf, slide 43–51.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 161,
+   "id": "C161",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "ESP ban đầu=1000h. Sau push eax; push ebx, ESP bằng?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "0FFCh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "1000h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "0FF8h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "1008h."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Hai PUSH 32 bit giảm tổng cộng 8 byte.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 162,
+   "id": "C162",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "ESP ban đầu=1000h. Sau push eax; pop ebx, ESP bằng?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1004h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "0FFCh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "0FF8h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "1000h."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Một PUSH và một POP 32 bit cân bằng.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 163,
+   "id": "C163",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "EAX=4, EBX=7. Sau push eax; mov eax,9; pop ebx, EAX và EBX là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "4 và 9."
+    },
+    {
+     "id": "B",
+     "noi_dung": "9 và 4."
+    },
+    {
+     "id": "C",
+     "noi_dung": "9 và 7."
+    },
+    {
+     "id": "D",
+     "noi_dung": "4 và 7."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Giá trị 4 được lưu, sau đó POP vào EBX; EAX giữ 9.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 164,
+   "id": "C164",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "EAX=8. Sau push eax; add eax,5; pop eax, EAX bằng?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "13."
+    },
+    {
+     "id": "B",
+     "noi_dung": "0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "5."
+    },
+    {
+     "id": "D",
+     "noi_dung": "8."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: POP phục hồi giá trị trước PUSH, không giữ kết quả 13.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 165,
+   "id": "C165",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "PUSH một DWORD sau khi ESP=2000h. Địa chỉ DWORD vừa lưu là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1FFEh."
+    },
+    {
+     "id": "B",
+     "noi_dung": "2004h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "1FFCh."
+    },
+    {
+     "id": "D",
+     "noi_dung": "2000h."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "ESP giảm 4 trước khi ghi dữ liệu.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 166,
+   "id": "C166",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Sau push eax; push ebx; pop ebx mà chưa pop eax, ESP so với ban đầu thay đổi?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Không đổi."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Giảm 8 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Giảm 4 byte."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Tăng 4 byte."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Còn một DWORD chưa được lấy ra.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 167,
+   "id": "C167",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Nếu gần đầu thủ tục có push ebp; mov ebp,esp, địa chỉ return trong near procedure 32 bit nằm ở đâu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "[ebp]."
+    },
+    {
+     "id": "B",
+     "noi_dung": "[ebp+4]."
+    },
+    {
+     "id": "C",
+     "noi_dung": "[ebp+8]."
+    },
+    {
+     "id": "D",
+     "noi_dung": "[ebp−4]."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: [EBP] là EBP cũ; địa chỉ trở về ngay phía trên.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 168,
+   "id": "C168",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Trong cùng khung stack 32 bit và tham số được đặt theo stdcall, tham số DWORD đầu tiên thường ở đâu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "[ebp+4]."
+    },
+    {
+     "id": "B",
+     "noi_dung": "[ebp+8]."
+    },
+    {
+     "id": "C",
+     "noi_dung": "[ebp−8]."
+    },
+    {
+     "id": "D",
+     "noi_dung": "[ebp]."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: EBP cũ 4 byte và return address 4 byte nằm trước tham số.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 169,
+   "id": "C169",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Sau thiết lập EBP, sub esp,8 thường có ý nghĩa gì?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Lấy địa chỉ trở về."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Dọn hai tham số do bên gọi truyền."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Làm EBP giảm 8."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Dành 8 byte stack cho biến cục bộ."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Phát triển stack xuống 8 byte, EBP không đổi.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 170,
+   "id": "C170",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Thủ tục dùng khung truyền thống với biến cục bộ, chuỗi nào khôi phục khung trước RET?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "push esp; pop ebp; ret."
+    },
+    {
+     "id": "B",
+     "noi_dung": "pop ebp; sub esp,8; ret."
+    },
+    {
+     "id": "C",
+     "noi_dung": "mov ebp,esp; push ebp; ret."
+    },
+    {
+     "id": "D",
+     "noi_dung": "mov esp,ebp; pop ebp; ret."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Đưa ESP về EBP cũ lưu trên stack, rồi phục hồi EBP.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 171,
+   "id": "C171",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "CALL một thủ tục gần (near) 32 bit, không xét bản thân thủ tục, ESP thay đổi bao nhiêu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Giảm 8 byte luôn luôn."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Giảm 4 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Tăng 4 byte."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Không đổi."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Địa chỉ trở về 32 bit được PUSH.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 172,
+   "id": "C172",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Đối với near RET 32 bit không có toán hạng, ESP thay đổi bao nhiêu?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Tăng 8 byte."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Tăng 4 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Không đổi."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Giảm 4 byte."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: POP địa chỉ trở về vào luồng lệnh.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 173,
+   "id": "C173",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Nếu caller push hai tham số DWORD trước CALL, callee dùng RET 8 đúng quy ước, caller nên làm gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Sub ESP 8 để khôi phục."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Luôn add esp,8 lần nữa."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Không thêm add esp,8 để dọn chính hai tham số đó."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Luôn push hai tham số thêm lần nữa."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Callee đã dọn tham số; dọn hai lần làm stack lệch.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 174,
+   "id": "C174",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Nếu quy ước cdecl 32 bit và callee RET không có toán hạng sau khi nhận hai DWORD, caller thường làm gì?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ret 8 ngay trong caller chỉ để dọn tham số."
+    },
+    {
+     "id": "B",
+     "noi_dung": "pop eip."
+    },
+    {
+     "id": "C",
+     "noi_dung": "add esp,8 sau CALL."
+    },
+    {
+     "id": "D",
+     "noi_dung": "sub esp,8 sau CALL."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: cdecl giao trách nhiệm dọn tham số cho bên gọi.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 175,
+   "id": "C175",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Tại sao truyền địa chỉ mảng thường không cần PUSH từng phần tử?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Địa chỉ mảng luôn chứa tổng mảng."
+    },
+    {
+     "id": "B",
+     "noi_dung": "CPU tự sao chép mọi phần tử khi PUSH địa chỉ."
+    },
+    {
+     "id": "C",
+     "noi_dung": "PUSH từng phần tử bị IA-32 cấm."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Truyền địa chỉ đầu và kích thước cho phép thủ tục truy cập trực tiếp vùng nhớ."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Truyền tham chiếu tránh sao chép toàn mảng.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 176,
+   "id": "C176",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Nếu thủ tục nhận địa chỉ biến trong ESI rồi mov DWORD PTR [esi],9, biến bên gọi thay đổi thế nào?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Biến bên gọi không thể đổi vì thủ tục tách biệt."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Chỉ ESI đổi thành 9."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ESP tự tăng 9."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Giá trị tại địa chỉ được ghi thành 9."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Truyền địa chỉ cho phép sửa trực tiếp dữ liệu bên gọi.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 177,
+   "id": "C177",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Nếu chỉ truyền giá trị của biến a=5 qua EAX, thủ tục add eax,1 rồi RET nhưng không ghi vào vùng nhớ a, a là?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Bằng 6 tự động."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Bằng địa chỉ EAX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Vẫn bằng 5."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Bằng 0 do RET."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Thay giá trị bản sao thanh ghi không đổi biến gốc.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 178,
+   "id": "C178",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Nhận định nào đúng khi gọi thủ tục thư viện trong vòng lặp cần bộ đếm ECX?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Phải biết giao diện/quy ước bảo toàn; lưu ECX nếu thủ tục có thể phá giá trị cần dùng."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Mọi thủ tục thư viện luôn xóa ECX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "CALL tự động lưu tất cả thanh ghi đa dụng."
+    },
+    {
+     "id": "D",
+     "noi_dung": "POP ECX sau CALL dù chưa PUSH là đủ."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: CALL chỉ tự lưu địa chỉ trở về, không tự bảo toàn tất cả.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 179,
+   "id": "C179",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Chương trình con đệ quy thiếu điều kiện dừng có thể gây lỗi nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Gọi lồng liên tục, cuối cùng có thể tràn stack."
+    },
+    {
+     "id": "B",
+     "noi_dung": "CPU tự dừng ở tầng gọi thứ hai."
+    },
+    {
+     "id": "C",
+     "noi_dung": "RET tự sinh điều kiện dừng."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Giá trị EAX không bao giờ thay đổi."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Cần trường hợp cơ sở trong đệ quy.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 180,
+   "id": "C180",
+   "phan": "B",
+   "so_nhom": 10,
+   "ten_nhom": "Stack, bảo toàn thanh ghi và gọi hàm",
+   "cau_hoi": "Thủ tục sau nhận EAX=3, EBX=4, ECX=7 và trả tổng qua EAX. Sau push ebx; add eax,ebx; pop ebx; ret, EAX/EBX là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "4/7."
+    },
+    {
+     "id": "B",
+     "noi_dung": "7/4."
+    },
+    {
+     "id": "C",
+     "noi_dung": "3/4."
+    },
+    {
+     "id": "D",
+     "noi_dung": "7/7."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "EBX được giữ, EAX chứa kết quả 3+4.",
+   "nguon": "chapt_05.pdf, slide 3–30; chapt_08.pdf, slide 3–32, 38–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 181,
+   "id": "C181",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "a WORD 10,20,30. Muốn đi từ phần tử 1 tới phần tử 2 bằng ESI, tăng ESI bao nhiêu?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "2."
+    },
+    {
+     "id": "B",
+     "noi_dung": "4."
+    },
+    {
+     "id": "C",
+     "noi_dung": "16."
+    },
+    {
+     "id": "D",
+     "noi_dung": "1."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "WORD là 2 byte.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 182,
+   "id": "C182",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "a BYTE 3,5,7. Nếu ESI trỏ đầu mảng, sau mov al,[esi+2], AL bằng?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "7."
+    },
+    {
+     "id": "B",
+     "noi_dung": "3."
+    },
+    {
+     "id": "C",
+     "noi_dung": "2."
+    },
+    {
+     "id": "D",
+     "noi_dung": "5."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Offset 2 byte đến phần tử thứ ba của mảng BYTE.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 183,
+   "id": "C183",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "a DWORD 10,20,30,40. Với ESI=2 là chỉ số từ 0, toán hạng nào đọc a[2]?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "[a+esi*4]."
+    },
+    {
+     "id": "B",
+     "noi_dung": "[a+esi*2]."
+    },
+    {
+     "id": "C",
+     "noi_dung": "[a+esi]."
+    },
+    {
+     "id": "D",
+     "noi_dung": "[a+esi*8]."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Phải nhân chỉ số với kích thước DWORD.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 184,
+   "id": "C184",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "a DWORD 3,5,7,9. ESI trỏ đầu, ECX=4. Vòng đọc DWORD rồi inc esi thay vì add esi,4 sai ở đâu?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "ECX tự tăng 4."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Không sai, mọi phần tử cách nhau 1 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Chỉ đọc được phần tử cuối."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Đọc tại các địa chỉ cách nhau 1 byte, không đúng ranh giới phần tử."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Địa chỉ không căn theo kích thước phần tử.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 185,
+   "id": "C185",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "a DWORD 5,0,−2,8. Đếm số phần tử có giá trị khác 0 theo diễn giải có dấu, kết quả?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "1."
+    },
+    {
+     "id": "B",
+     "noi_dung": "3."
+    },
+    {
+     "id": "C",
+     "noi_dung": "4."
+    },
+    {
+     "id": "D",
+     "noi_dung": "2."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Chỉ có một phần tử bằng 0.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 186,
+   "id": "C186",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "a SDWORD −4,−1,−9. Nếu khởi tạo max=0 và chỉ cập nhật khi phần tử lớn hơn max, kết quả sai sẽ là?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "0."
+    },
+    {
+     "id": "B",
+     "noi_dung": "−9."
+    },
+    {
+     "id": "C",
+     "noi_dung": "−1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "−4."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: Mọi phần tử đều âm; max đúng là −1.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 187,
+   "id": "C187",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "Tìm max trong mảng SDWORD. Lệnh nhảy nào thích hợp sau cmp eax,ebx để cập nhật khi EAX lớn hơn EBX?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "JB."
+    },
+    {
+     "id": "B",
+     "noi_dung": "JA."
+    },
+    {
+     "id": "C",
+     "noi_dung": "JLE."
+    },
+    {
+     "id": "D",
+     "noi_dung": "JG."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: Với số có dấu, dùng JG chứ không dùng JA.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 188,
+   "id": "C188",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "Trong mảng DWORD dài đúng 5 phần tử, chỉ số hợp lệ từ 0 đến đâu?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "6."
+    },
+    {
+     "id": "B",
+     "noi_dung": "4."
+    },
+    {
+     "id": "C",
+     "noi_dung": "5."
+    },
+    {
+     "id": "D",
+     "noi_dung": "20."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "Lưu ý: Chỉ số cuối = LENGTHOF−1.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 189,
+   "id": "C189",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "a DWORD 5 DUP(0). SIZEOF a bằng 20. Nếu lấy ECX=SIZEOF a rồi LOOP qua từng DWORD, lỗi gì?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Lặp 5 lượt đúng."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Mỗi LOOP tự chia ECX cho 4."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Lặp 20 lượt thay vì 5, có thể truy cập vượt mảng."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Vòng lặp không chạy."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Lưu ý: Số lượt phải dùng LENGTHOF, không phải tổng byte.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 190,
+   "id": "C190",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "Mảng 3 hàng, 4 cột kiểu DWORD lưu theo hàng. Offset a[1][2] (từ 0) bằng?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "24 byte."
+    },
+    {
+     "id": "B",
+     "noi_dung": "20 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "12 byte."
+    },
+    {
+     "id": "D",
+     "noi_dung": "6 byte."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: (1×4+2)×4=24.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 191,
+   "id": "C191",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "Mảng 2×3 kiểu WORD lưu theo hàng. Phần tử a[1][0] cách đầu mảng bao nhiêu byte?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "12 byte."
+    },
+    {
+     "id": "B",
+     "noi_dung": "2 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "3 byte."
+    },
+    {
+     "id": "D",
+     "noi_dung": "6 byte."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Một hàng 3 WORD chiếm 6 byte.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 192,
+   "id": "C192",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "Với s BYTE \"AB\",0, ASCII byte tại s+2 là gì?",
+   "nhan": [
+    "DỄ NHẦM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "00h."
+    },
+    {
+     "id": "B",
+     "noi_dung": "42h."
+    },
+    {
+     "id": "C",
+     "noi_dung": "30h."
+    },
+    {
+     "id": "D",
+     "noi_dung": "41h."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: NUL đánh dấu kết thúc; khác ký tự '0'.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 193,
+   "id": "C193",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "Trong Irvine32, để WriteString in s BYTE \"Hi\",0, cần đưa gì vào EDX trước CALL?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Nội dung DWORD tại s."
+    },
+    {
+     "id": "B",
+     "noi_dung": "LENGTHOF s."
+    },
+    {
+     "id": "C",
+     "noi_dung": "OFFSET s."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Giá trị 2."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "WriteString nhận địa chỉ chuỗi NUL qua EDX.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "C"
+  },
+  {
+   "so_cau": 194,
+   "id": "C194",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "ReadString trong Irvine32 thường trả số ký tự đã nhập qua thanh ghi nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EBP."
+    },
+    {
+     "id": "B",
+     "noi_dung": "EAX."
+    },
+    {
+     "id": "C",
+     "noi_dung": "ESP."
+    },
+    {
+     "id": "D",
+     "noi_dung": "EIP."
+    }
+   ],
+   "dap_an": "B",
+   "giai_thich": "EDX chỉ buffer, ECX chỉ giới hạn; EAX trả độ dài.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "B"
+  },
+  {
+   "so_cau": 195,
+   "id": "C195",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "CLD tác động đến DF thế nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "DF=0, lệnh chuỗi tự tăng con trỏ tương ứng."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Xóa toàn bộ EFLAGS."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Đặt ECX=0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "DF=1, lệnh chuỗi tự giảm con trỏ."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "CLD clear direction flag, dùng khi xử lý thuận.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 196,
+   "id": "C196",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "STD tác động đến DF thế nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Không tác động DF."
+    },
+    {
+     "id": "B",
+     "noi_dung": "DF=0, lệnh chuỗi tự tăng con trỏ."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Đặt ZF=1 và ECX=0."
+    },
+    {
+     "id": "D",
+     "noi_dung": "DF=1, lệnh chuỗi tự giảm con trỏ tương ứng."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "STD set direction flag.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 197,
+   "id": "C197",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "CLD; ECX=3; ESI nguồn, EDI đích. Sau REP MOVSD, mỗi con trỏ tăng bao nhiêu?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "12 byte."
+    },
+    {
+     "id": "B",
+     "noi_dung": "8 byte."
+    },
+    {
+     "id": "C",
+     "noi_dung": "3 byte."
+    },
+    {
+     "id": "D",
+     "noi_dung": "4 byte."
+    }
+   ],
+   "dap_an": "A",
+   "giai_thich": "Lưu ý: MOVSD sao chép DWORD, mỗi lượt tăng 4; 3 lượt.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "A"
+  },
+  {
+   "so_cau": 198,
+   "id": "C198",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "CLD; ECX=0; REP MOVSB. Bao nhiêu byte được sao chép?",
+   "nhan": [
+    "TRỌNG TÂM"
+   ],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "256."
+    },
+    {
+     "id": "B",
+     "noi_dung": "FFFFFFFFh."
+    },
+    {
+     "id": "C",
+     "noi_dung": "1."
+    },
+    {
+     "id": "D",
+     "noi_dung": "0."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "Lưu ý: REP kiểm tra bộ đếm trước lần thực thi, khác LOOP ở ECX=0.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 199,
+   "id": "C199",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "SCASB trong IA-32 thông thường so sánh dữ liệu nào?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "EBX với ECX."
+    },
+    {
+     "id": "B",
+     "noi_dung": "AH với byte tại ESP."
+    },
+    {
+     "id": "C",
+     "noi_dung": "EAX với DWORD tại ESI."
+    },
+    {
+     "id": "D",
+     "noi_dung": "AL với byte tại địa chỉ EDI."
+    }
+   ],
+   "dap_an": "D",
+   "giai_thich": "SCASB quét bộ nhớ đích; DF quyết định điều chỉnh EDI.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "D"
+  },
+  {
+   "so_cau": 200,
+   "id": "C200",
+   "phan": "B",
+   "so_nhom": 11,
+   "ten_nhom": "Mảng, chuỗi và xử lý chỉ số",
+   "cau_hoi": "Muốn tìm độ dài chuỗi NUL bằng vòng lặp, điều kiện dừng phù hợp là?",
+   "nhan": [],
+   "code": null,
+   "lua_chon": [
+    {
+     "id": "A",
+     "noi_dung": "Ký tự đang đọc bằng ASCII '0' (30h)."
+    },
+    {
+     "id": "B",
+     "noi_dung": "Địa chỉ con trỏ bằng 0 dù byte khác 0."
+    },
+    {
+     "id": "C",
+     "noi_dung": "Byte đang đọc bằng 0; không đếm byte NUL."
+    },
+    {
+     "id": "D",
+     "noi_dung": "Đếm luôn SIZEOF của buffer bất kể nội dung."
+    }
+   ],
+   "dap_an": "C",
+   "giai_thich": "Chuỗi kết thúc bởi byte 0, dung lượng buffer không phải độ dài nội dung.",
+   "nguon": "chapt_04.pdf, slide 40–74; chapt_05.pdf, slide 36–48; chapt_09.pdf, slide 3–19, 23–35, 39–58.",
+   "giai_thich_letter": "C"
+  }
+ ]
+}
