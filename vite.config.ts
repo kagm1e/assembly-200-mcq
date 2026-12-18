@@ -1,7 +1,12 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-export default defineConfig({
+// GitHub Pages phục vụ project site tại /<ten-repo>/, nên bản build cho Pages
+// phải dùng base tương ứng. Build/dev thường vẫn chạy ở gốc "/".
+const PAGES_BASE = "/assembly-200-mcq/";
+
+export default defineConfig(({ mode }) => ({
+  base: mode === "pages" ? PAGES_BASE : "/",
   plugins: [react()],
   server: {
     host: true,
@@ -21,4 +26,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));
