@@ -1,5 +1,7 @@
 # Assembly IA-32 — 200 câu trắc nghiệm
 
+**Web online: https://kagm1e.github.io/assembly-200-mcq/**
+
 Web ôn thi **Assembly Language for x86 Processors (IA-32, MASM, Irvine32)**. Toàn bộ nội dung lấy
 nguyên văn từ file đề gốc:
 
@@ -59,6 +61,24 @@ npm run dev        # http://localhost:5173
 npm run build      # -> dist/
 npm run preview    # http://localhost:4173
 ```
+
+Bản build cho GitHub Pages dùng base `/assembly-200-mcq/`:
+
+```bash
+npm run build:pages
+```
+
+## Deploy
+
+Repo public: **https://github.com/kagm1e/assembly-200-mcq** · Pages bật ở chế độ *GitHub Actions*
+(`build_type: workflow`). Workflow `.github/workflows/deploy-pages.yml` tự chạy mỗi lần push `main`:
+
+1. `npm ci`
+2. `npm run build:pages` (base `/assembly-200-mcq/`)
+3. `actions/upload-pages-artifact` → `actions/deploy-pages`
+
+Link sống: **https://kagm1e.github.io/assembly-200-mcq/**. Vì app dùng `HashRouter`, mọi deep link
+(`#/quiz?nhom=6`, `#/questions`) chạy trực tiếp trên Pages mà không cần rewrite rule.
 
 ## Cấu trúc
 
